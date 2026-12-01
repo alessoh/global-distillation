@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30T06:37:20.830Z",
+  "updated": "2026-12-01T06:37:19.221Z",
   "generatedBy": "scripts/update-data.mjs",
   "arxiv": {
-    "totalKD": 5617,
-    "last30d": 72,
+    "totalKD": 5630,
+    "last30d": 73,
     "perYear": [
       {
         "year": 2015,
@@ -51,10 +51,108 @@
       },
       {
         "year": 2026,
-        "count": 979
+        "count": 992
       }
     ],
     "recent": [
+      {
+        "title": "Mining the Shadows: Distilling Dark Ranking Knowledge for OOD Detection",
+        "url": "http://arxiv.org/abs/2611.40337v1",
+        "published": "2026-11-30T03:22:31Z",
+        "authors": [
+          "Dishanika Denipitiyage",
+          "Aditya Krishna Menon",
+          "Nishavi Ranaweera"
+        ]
+      },
+      {
+        "title": "One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL",
+        "url": "http://arxiv.org/abs/2611.39859v1",
+        "published": "2026-11-29T16:48:40Z",
+        "authors": [
+          "Juhyeon Kim",
+          "Chanjae Song",
+          "Mun Yong Yi"
+        ]
+      },
+      {
+        "title": "Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation",
+        "url": "http://arxiv.org/abs/2611.39690v1",
+        "published": "2026-11-29T14:09:10Z",
+        "authors": [
+          "Zhanshi Zhu",
+          "Xinghua Ma",
+          "Wei Wang"
+        ]
+      },
+      {
+        "title": "Offline Cross-Tokenizer Distillation on a UTF-8 Byte Clock at Zero Teacher VRAM",
+        "url": "http://arxiv.org/abs/2611.39489v1",
+        "published": "2026-11-29T09:28:43Z",
+        "authors": [
+          "Pavan Komireddy"
+        ]
+      },
+      {
+        "title": "Mic-drop: Bridging device gaps in acoustic scene classification via unsupervised domain adaptation",
+        "url": "http://arxiv.org/abs/2611.39158v1",
+        "published": "2026-11-28T23:21:58Z",
+        "authors": [
+          "Abhishek Dileep",
+          "Naman Pratap Singh",
+          "Himanshu Yadav"
+        ]
+      },
+      {
+        "title": "A Dynamic Knowledge Distillation Framework for Mitigating Spatial Ambiguity in Lightweight Dual-Channel Speech Enhancement",
+        "url": "http://arxiv.org/abs/2611.38961v1",
+        "published": "2026-11-28T16:32:03Z",
+        "authors": [
+          "Yifei Yang",
+          "Zheng Wang",
+          "Yu Sun"
+        ]
+      },
+      {
+        "title": "Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning",
+        "url": "http://arxiv.org/abs/2611.38725v1",
+        "published": "2026-11-28T10:31:15Z",
+        "authors": [
+          "Li-Jun Zhao",
+          "Haowen Xiao",
+          "Haoqian Wang"
+        ]
+      },
+      {
+        "title": "Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks",
+        "url": "http://arxiv.org/abs/2611.38228v1",
+        "published": "2026-11-27T19:43:15Z",
+        "authors": [
+          "Jonathan Merchan",
+          "Deepanshu Mody",
+          "Acey Vogelstein"
+        ]
+      },
+      {
+        "title": "Towards Deployable Learned Receivers for Non-Terrestrial Networks",
+        "url": "http://arxiv.org/abs/2611.37286v1",
+        "published": "2026-11-27T11:20:43Z",
+        "authors": [
+          "Tim Düe",
+          "Fayad Haddad",
+          "Dirk Wübben"
+        ]
+      },
+      {
+        "title": "MouseSeg: Open Source 3D Mouse Organ and Tumor CT Segmentation in Under 10 Seconds Without GPUs",
+        "url": "http://arxiv.org/abs/2611.35548v1",
+        "published": "2026-11-26T04:56:04Z",
+        "authors": [
+          "Joseph B. Schulz",
+          "Campbell Haasch",
+          "Ohyun Kwon"
+        ]
+      },
       {
         "title": "Repairing the Trustworthiness of Distilled Language Models",
         "url": "http://arxiv.org/abs/2611.34831v1",
@@ -74,194 +172,99 @@
           "Yu Wang",
           "Chengqing Yu"
         ]
-      },
-      {
-        "title": "Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability",
-        "url": "http://arxiv.org/abs/2611.34025v1",
-        "published": "2026-11-25T09:12:38Z",
-        "authors": [
-          "Tjeng Wawan Cenggoro"
-        ]
-      },
-      {
-        "title": "Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning",
-        "url": "http://arxiv.org/abs/2611.33749v1",
-        "published": "2026-11-25T04:10:53Z",
-        "authors": [
-          "Junsu Kim",
-          "Seungryul Baek"
-        ]
-      },
-      {
-        "title": "Rethinking Knowledge Distillation for Diffusion Language Models",
-        "url": "http://arxiv.org/abs/2611.33670v1",
-        "published": "2026-11-25T02:32:26Z",
-        "authors": [
-          "Yuxuan Sun",
-          "Yuanjian Xu",
-          "Jianing Hao"
-        ]
-      },
-      {
-        "title": "Measuring Layer-wise Intrinsic Dimensionality of FFNs in LLMs via PCA",
-        "url": "http://arxiv.org/abs/2611.32782v1",
-        "published": "2026-11-24T15:11:53Z",
-        "authors": [
-          "Daehee Kim"
-        ]
-      },
-      {
-        "title": "LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation",
-        "url": "http://arxiv.org/abs/2611.32590v1",
-        "published": "2026-11-24T13:26:54Z",
-        "authors": [
-          "Xiaodong Li",
-          "Junfeng Zhang",
-          "Shichao Nie"
-        ]
-      },
-      {
-        "title": "TDD: Target-Discrepancy Distillation for Underwater Image Enhancement",
-        "url": "http://arxiv.org/abs/2611.32467v1",
-        "published": "2026-11-24T12:01:34Z",
-        "authors": [
-          "Zefan Feng",
-          "Zhaocheng Yu",
-          "Laibin Chang"
-        ]
-      },
-      {
-        "title": "Distillation of a Normalising Flow into a Compact Symbolic Expression for Real-Time Anomaly Detection at the LHC Level-1 Trigger",
-        "url": "http://arxiv.org/abs/2611.30896v1",
-        "published": "2026-11-23T15:59:27Z",
-        "authors": [
-          "Justin Bollhalder",
-          "Florencia Canelli",
-          "Valentina Guglielmi"
-        ]
-      },
-      {
-        "title": "MedTimeQ: Query-guided fusion of time-series foundation models and LLMs for multi-lead ECG classification",
-        "url": "http://arxiv.org/abs/2611.29690v1",
-        "published": "2026-11-22T18:53:26Z",
-        "authors": [
-          "Kiana Taktehrani",
-          "Maryam Hosseini",
-          "Arash Mohammadi"
-        ]
-      },
-      {
-        "title": "HKD-ACPA: Heterogeneous Knowledge Distillation Adversarial Cyber-Physical Attacks in Power Grids",
-        "url": "http://arxiv.org/abs/2611.29418v1",
-        "published": "2026-11-22T11:49:24Z",
-        "authors": [
-          "Junhao Ren",
-          "Honglin Gao",
-          "Shuo Feng"
-        ]
-      },
-      {
-        "title": "HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation",
-        "url": "http://arxiv.org/abs/2611.29094v1",
-        "published": "2026-11-21T23:32:01Z",
-        "authors": [
-          "Wen Xu",
-          "Xiaomin Zhang",
-          "Yucheng Yang"
-        ]
       }
     ]
   },
   "huggingface": {
-    "distillModels": 17487,
+    "distillModels": 17496,
     "top": [
       {
         "id": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
-        "downloads": 1135943,
-        "likes": 301,
+        "downloads": 1080056,
+        "likes": 302,
         "url": "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
       },
       {
         "id": "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
-        "downloads": 1037302,
-        "likes": 206,
+        "downloads": 1044086,
+        "likes": 207,
         "url": "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF"
       },
       {
         "id": "mradermacher/Qwen3.8-27B-Fable-5-Coding-Distilled-GGUF",
-        "downloads": 958768,
+        "downloads": 969754,
         "likes": 41,
         "url": "https://huggingface.co/mradermacher/Qwen3.8-27B-Fable-5-Coding-Distilled-GGUF"
       },
       {
         "id": "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
-        "downloads": 918905,
+        "downloads": 930628,
         "likes": 24,
         "url": "https://huggingface.co/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF"
       },
       {
         "id": "facebook/nllb-200-distilled-600M",
-        "downloads": 627297,
-        "likes": 1024,
+        "downloads": 627218,
+        "likes": 1025,
         "url": "https://huggingface.co/facebook/nllb-200-distilled-600M"
       },
       {
         "id": "distil-whisper/distil-large-v3",
-        "downloads": 595048,
+        "downloads": 581231,
         "likes": 387,
         "url": "https://huggingface.co/distil-whisper/distil-large-v3"
       },
       {
         "id": "empero-ai/Qwen3.8-4B-Distill-GGUF",
-        "downloads": 565479,
-        "likes": 215,
+        "downloads": 567795,
+        "likes": 216,
         "url": "https://huggingface.co/empero-ai/Qwen3.8-4B-Distill-GGUF"
       },
       {
+        "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+        "downloads": 527020,
+        "likes": 1686,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
+      },
+      {
         "id": "empero-ai/Qwen3.8-9B-Distill-GGUF",
-        "downloads": 515215,
+        "downloads": 514419,
         "likes": 369,
         "url": "https://huggingface.co/empero-ai/Qwen3.8-9B-Distill-GGUF"
       },
       {
         "id": "empero-ai/Qwen3.8-2B-Distill-GGUF",
-        "downloads": 512152,
-        "likes": 186,
+        "downloads": 509790,
+        "likes": 187,
         "url": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF"
       },
       {
-        "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-        "downloads": 500180,
-        "likes": 1686,
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
-      },
-      {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
-        "downloads": 454000,
-        "likes": 1680,
+        "downloads": 459465,
+        "likes": 1682,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
       },
       {
         "id": "casperhansen/deepseek-r1-distill-qwen-32b-awq",
-        "downloads": 378070,
+        "downloads": 384524,
         "likes": 12,
         "url": "https://huggingface.co/casperhansen/deepseek-r1-distill-qwen-32b-awq"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
-        "downloads": 297909,
-        "likes": 975,
+        "downloads": 300303,
+        "likes": 976,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
       },
       {
         "id": "EssentialAI/eai-distill-0.5b",
-        "downloads": 282553,
+        "downloads": 282322,
         "likes": 28,
         "url": "https://huggingface.co/EssentialAI/eai-distill-0.5b"
       },
       {
         "id": "facebook/nllb-200-distilled-1.3B",
-        "downloads": 254856,
+        "downloads": 249771,
         "likes": 195,
         "url": "https://huggingface.co/facebook/nllb-200-distilled-1.3B"
       }
@@ -269,62 +272,62 @@
     "tracked": [
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-        "downloads": 500180,
+        "downloads": 527020,
         "likes": 1686,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
-        "downloads": 297909,
-        "likes": 975,
+        "downloads": 300303,
+        "likes": 976,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
-        "downloads": 71198,
+        "downloads": 71091,
         "likes": 925,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
-        "downloads": 454000,
-        "likes": 1680,
+        "downloads": 459465,
+        "likes": 1682,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
       },
       {
         "id": "distilbert/distilbert-base-uncased",
-        "downloads": 4948376,
+        "downloads": 4873447,
         "likes": 1152,
         "url": "https://huggingface.co/distilbert/distilbert-base-uncased"
       },
       {
         "id": "Qwen/Qwen3-8B",
-        "downloads": 5412224,
-        "likes": 2221,
+        "downloads": 5407244,
+        "likes": 2225,
         "url": "https://huggingface.co/Qwen/Qwen3-8B"
       },
       {
         "id": "google/gemma-3-4b-it",
-        "downloads": 1107950,
-        "likes": 1725,
+        "downloads": 1088177,
+        "likes": 1728,
         "url": "https://huggingface.co/google/gemma-3-4b-it"
       },
       {
         "id": "meta-llama/Llama-3.2-3B-Instruct",
-        "downloads": 621245,
-        "likes": 3116,
+        "downloads": 618118,
+        "likes": 3129,
         "url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"
       },
       {
         "id": "microsoft/Phi-4-mini-instruct",
-        "downloads": 302600,
+        "downloads": 298992,
         "likes": 901,
         "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
       },
       {
         "id": "HuggingFaceTB/SmolLM3-3B",
-        "downloads": 134979,
-        "likes": 1096,
+        "downloads": 134739,
+        "likes": 1097,
         "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
       }
     ]
@@ -333,9 +336,9 @@
     "repos": [
       {
         "repo": "huggingface/trl",
-        "stars": 19864,
+        "stars": 19875,
         "forks": 3181,
-        "pushedAt": "2026-11-30T06:20:18Z",
+        "pushedAt": "2026-12-01T06:25:26Z",
         "url": "https://github.com/huggingface/trl"
       },
       {
@@ -347,57 +350,57 @@
       },
       {
         "repo": "pytorch/torchtune",
-        "stars": 5826,
-        "forks": 769,
+        "stars": 5825,
+        "forks": 771,
         "pushedAt": "2026-11-19T19:07:55Z",
         "url": "https://github.com/meta-pytorch/torchtune"
       },
       {
         "repo": "NVIDIA/NeMo",
-        "stars": 18799,
-        "forks": 3705,
-        "pushedAt": "2026-11-30T00:50:12Z",
+        "stars": 18800,
+        "forks": 3703,
+        "pushedAt": "2026-12-01T01:12:05Z",
         "url": "https://github.com/NVIDIA-NeMo/Speech"
       },
       {
         "repo": "axolotl-ai-cloud/axolotl",
-        "stars": 12756,
-        "forks": 1488,
-        "pushedAt": "2026-11-27T21:16:16Z",
+        "stars": 12760,
+        "forks": 1491,
+        "pushedAt": "2026-12-01T00:44:04Z",
         "url": "https://github.com/axolotl-ai-cloud/axolotl"
       },
       {
         "repo": "unslothai/unsloth",
-        "stars": 80540,
-        "forks": 7520,
-        "pushedAt": "2026-11-30T06:36:28Z",
+        "stars": 80578,
+        "forks": 7538,
+        "pushedAt": "2026-12-01T06:33:19Z",
         "url": "https://github.com/unslothai/unsloth"
       },
       {
         "repo": "hiyouga/LLaMA-Factory",
-        "stars": 76322,
-        "forks": 9425,
+        "stars": 76333,
+        "forks": 9426,
         "pushedAt": "2026-11-28T06:26:36Z",
         "url": "https://github.com/hiyouga/LlamaFactory"
       },
       {
         "repo": "vllm-project/vllm",
-        "stars": 97874,
-        "forks": 25481,
-        "pushedAt": "2026-11-30T06:17:48Z",
+        "stars": 97929,
+        "forks": 25526,
+        "pushedAt": "2026-12-01T06:33:56Z",
         "url": "https://github.com/vllm-project/vllm"
       },
       {
         "repo": "sgl-project/sglang",
-        "stars": 39195,
-        "forks": 10995,
-        "pushedAt": "2026-11-30T06:32:51Z",
+        "stars": 39236,
+        "forks": 11004,
+        "pushedAt": "2026-12-01T06:33:07Z",
         "url": "https://github.com/sgl-project/sglang"
       },
       {
         "repo": "huggingface/open-r1",
         "stars": 26492,
-        "forks": 2453,
+        "forks": 2452,
         "pushedAt": "2026-10-26T12:18:39Z",
         "url": "https://github.com/huggingface/open-r1"
       },
@@ -410,29 +413,29 @@
       },
       {
         "repo": "EleutherAI/lm-evaluation-harness",
-        "stars": 14561,
-        "forks": 3855,
+        "stars": 14562,
+        "forks": 3862,
         "pushedAt": "2026-11-04T14:34:40Z",
         "url": "https://github.com/EleutherAI/lm-evaluation-harness"
       },
       {
         "repo": "SafeAILab/EAGLE",
-        "stars": 2586,
+        "stars": 2588,
         "forks": 298,
         "pushedAt": "2026-02-20T02:53:29Z",
         "url": "https://github.com/SafeAILab/EAGLE"
       },
       {
         "repo": "NovaSky-AI/SkyThought",
-        "stars": 3402,
+        "stars": 3401,
         "forks": 347,
         "pushedAt": "2025-07-12T03:05:27Z",
         "url": "https://github.com/NovaSky-AI/SkyThought"
       },
       {
         "repo": "simplescaling/s1",
-        "stars": 6670,
-        "forks": 755,
+        "stars": 6669,
+        "forks": 762,
         "pushedAt": "2025-06-25T18:59:18Z",
         "url": "https://github.com/simplescaling/s1"
       }
@@ -582,7 +585,5 @@
       }
     ]
   },
-  "errors": [
-    "arxiv: The operation was aborted due to timeout"
-  ]
+  "errors": []
 }
