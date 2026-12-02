@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:37:19.221Z",
+  "updated": "2026-12-02T06:36:48.321Z",
   "generatedBy": "scripts/update-data.mjs",
   "arxiv": {
     "totalKD": 5630,
@@ -176,95 +176,95 @@
     ]
   },
   "huggingface": {
-    "distillModels": 17496,
+    "distillModels": 17520,
     "top": [
       {
-        "id": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
-        "downloads": 1080056,
-        "likes": 302,
-        "url": "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
-      },
-      {
         "id": "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
-        "downloads": 1044086,
-        "likes": 207,
+        "downloads": 1054138,
+        "likes": 208,
         "url": "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF"
       },
       {
+        "id": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
+        "downloads": 1041126,
+        "likes": 303,
+        "url": "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
+      },
+      {
         "id": "mradermacher/Qwen3.8-27B-Fable-5-Coding-Distilled-GGUF",
-        "downloads": 969754,
-        "likes": 41,
+        "downloads": 981652,
+        "likes": 42,
         "url": "https://huggingface.co/mradermacher/Qwen3.8-27B-Fable-5-Coding-Distilled-GGUF"
       },
       {
         "id": "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
-        "downloads": 930628,
-        "likes": 24,
+        "downloads": 945394,
+        "likes": 25,
         "url": "https://huggingface.co/mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF"
       },
       {
         "id": "facebook/nllb-200-distilled-600M",
-        "downloads": 627218,
+        "downloads": 628280,
         "likes": 1025,
         "url": "https://huggingface.co/facebook/nllb-200-distilled-600M"
       },
       {
         "id": "distil-whisper/distil-large-v3",
-        "downloads": 581231,
-        "likes": 387,
+        "downloads": 574098,
+        "likes": 388,
         "url": "https://huggingface.co/distil-whisper/distil-large-v3"
       },
       {
         "id": "empero-ai/Qwen3.8-4B-Distill-GGUF",
-        "downloads": 567795,
+        "downloads": 569259,
         "likes": 216,
         "url": "https://huggingface.co/empero-ai/Qwen3.8-4B-Distill-GGUF"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-        "downloads": 527020,
+        "downloads": 553059,
         "likes": 1686,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
       },
       {
         "id": "empero-ai/Qwen3.8-9B-Distill-GGUF",
-        "downloads": 514419,
+        "downloads": 514142,
         "likes": 369,
         "url": "https://huggingface.co/empero-ai/Qwen3.8-9B-Distill-GGUF"
       },
       {
         "id": "empero-ai/Qwen3.8-2B-Distill-GGUF",
-        "downloads": 509790,
+        "downloads": 510717,
         "likes": 187,
         "url": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
-        "downloads": 459465,
-        "likes": 1682,
+        "downloads": 459238,
+        "likes": 1684,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
       },
       {
         "id": "casperhansen/deepseek-r1-distill-qwen-32b-awq",
-        "downloads": 384524,
+        "downloads": 384969,
         "likes": 12,
         "url": "https://huggingface.co/casperhansen/deepseek-r1-distill-qwen-32b-awq"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
-        "downloads": 300303,
+        "downloads": 303023,
         "likes": 976,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
       },
       {
         "id": "EssentialAI/eai-distill-0.5b",
-        "downloads": 282322,
+        "downloads": 281993,
         "likes": 28,
         "url": "https://huggingface.co/EssentialAI/eai-distill-0.5b"
       },
       {
         "id": "facebook/nllb-200-distilled-1.3B",
-        "downloads": 249771,
+        "downloads": 243941,
         "likes": 195,
         "url": "https://huggingface.co/facebook/nllb-200-distilled-1.3B"
       }
@@ -272,62 +272,62 @@
     "tracked": [
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-        "downloads": 527020,
+        "downloads": 553059,
         "likes": 1686,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
-        "downloads": 300303,
+        "downloads": 303023,
         "likes": 976,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
-        "downloads": 71091,
+        "downloads": 67687,
         "likes": 925,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
       },
       {
         "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
-        "downloads": 459465,
-        "likes": 1682,
+        "downloads": 459238,
+        "likes": 1684,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
       },
       {
         "id": "distilbert/distilbert-base-uncased",
-        "downloads": 4873447,
+        "downloads": 4463587,
         "likes": 1152,
         "url": "https://huggingface.co/distilbert/distilbert-base-uncased"
       },
       {
         "id": "Qwen/Qwen3-8B",
-        "downloads": 5407244,
-        "likes": 2225,
+        "downloads": 5410511,
+        "likes": 2229,
         "url": "https://huggingface.co/Qwen/Qwen3-8B"
       },
       {
         "id": "google/gemma-3-4b-it",
-        "downloads": 1088177,
+        "downloads": 1071001,
         "likes": 1728,
         "url": "https://huggingface.co/google/gemma-3-4b-it"
       },
       {
         "id": "meta-llama/Llama-3.2-3B-Instruct",
-        "downloads": 618118,
-        "likes": 3129,
+        "downloads": 615237,
+        "likes": 3140,
         "url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"
       },
       {
         "id": "microsoft/Phi-4-mini-instruct",
-        "downloads": 298992,
+        "downloads": 298860,
         "likes": 901,
         "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
       },
       {
         "id": "HuggingFaceTB/SmolLM3-3B",
-        "downloads": 134739,
-        "likes": 1097,
+        "downloads": 137849,
+        "likes": 1099,
         "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
       }
     ]
@@ -336,70 +336,70 @@
     "repos": [
       {
         "repo": "huggingface/trl",
-        "stars": 19875,
-        "forks": 3181,
-        "pushedAt": "2026-12-01T06:25:26Z",
+        "stars": 19888,
+        "forks": 3184,
+        "pushedAt": "2026-12-02T05:42:23Z",
         "url": "https://github.com/huggingface/trl"
       },
       {
         "repo": "arcee-ai/DistillKit",
-        "stars": 1102,
+        "stars": 1104,
         "forks": 147,
         "pushedAt": "2026-05-12T20:10:14Z",
         "url": "https://github.com/arcee-ai/DistillKit"
       },
       {
         "repo": "pytorch/torchtune",
-        "stars": 5825,
-        "forks": 771,
+        "stars": 5829,
+        "forks": 772,
         "pushedAt": "2026-11-19T19:07:55Z",
         "url": "https://github.com/meta-pytorch/torchtune"
       },
       {
         "repo": "NVIDIA/NeMo",
-        "stars": 18800,
+        "stars": 18805,
         "forks": 3703,
-        "pushedAt": "2026-12-01T01:12:05Z",
+        "pushedAt": "2026-12-02T04:01:10Z",
         "url": "https://github.com/NVIDIA-NeMo/Speech"
       },
       {
         "repo": "axolotl-ai-cloud/axolotl",
-        "stars": 12760,
-        "forks": 1491,
-        "pushedAt": "2026-12-01T00:44:04Z",
+        "stars": 12762,
+        "forks": 1489,
+        "pushedAt": "2026-12-01T19:34:15Z",
         "url": "https://github.com/axolotl-ai-cloud/axolotl"
       },
       {
         "repo": "unslothai/unsloth",
-        "stars": 80578,
-        "forks": 7538,
-        "pushedAt": "2026-12-01T06:33:19Z",
+        "stars": 80611,
+        "forks": 7547,
+        "pushedAt": "2026-12-02T06:32:07Z",
         "url": "https://github.com/unslothai/unsloth"
       },
       {
         "repo": "hiyouga/LLaMA-Factory",
-        "stars": 76333,
-        "forks": 9426,
-        "pushedAt": "2026-11-28T06:26:36Z",
+        "stars": 76350,
+        "forks": 9427,
+        "pushedAt": "2026-12-01T09:58:55Z",
         "url": "https://github.com/hiyouga/LlamaFactory"
       },
       {
         "repo": "vllm-project/vllm",
-        "stars": 97929,
-        "forks": 25526,
-        "pushedAt": "2026-12-01T06:33:56Z",
+        "stars": 97996,
+        "forks": 25595,
+        "pushedAt": "2026-12-02T06:24:51Z",
         "url": "https://github.com/vllm-project/vllm"
       },
       {
         "repo": "sgl-project/sglang",
-        "stars": 39236,
-        "forks": 11004,
-        "pushedAt": "2026-12-01T06:33:07Z",
+        "stars": 39279,
+        "forks": 11047,
+        "pushedAt": "2026-12-02T06:36:17Z",
         "url": "https://github.com/sgl-project/sglang"
       },
       {
         "repo": "huggingface/open-r1",
-        "stars": 26492,
+        "stars": 26497,
         "forks": 2452,
         "pushedAt": "2026-10-26T12:18:39Z",
         "url": "https://github.com/huggingface/open-r1"
@@ -413,14 +413,14 @@
       },
       {
         "repo": "EleutherAI/lm-evaluation-harness",
-        "stars": 14562,
-        "forks": 3862,
+        "stars": 14569,
+        "forks": 3864,
         "pushedAt": "2026-11-04T14:34:40Z",
         "url": "https://github.com/EleutherAI/lm-evaluation-harness"
       },
       {
         "repo": "SafeAILab/EAGLE",
-        "stars": 2588,
+        "stars": 2587,
         "forks": 298,
         "pushedAt": "2026-02-20T02:53:29Z",
         "url": "https://github.com/SafeAILab/EAGLE"
@@ -435,7 +435,7 @@
       {
         "repo": "simplescaling/s1",
         "stars": 6669,
-        "forks": 762,
+        "forks": 766,
         "pushedAt": "2025-06-25T18:59:18Z",
         "url": "https://github.com/simplescaling/s1"
       }
@@ -585,5 +585,7 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "arxiv: HTTP 403 for https://export.arxiv.org/api/query?search_query=all%3A%22knowledge%20distillation%22&sortBy=submittedDate&sortOrder=descending&max_results=12"
+  ]
 }
