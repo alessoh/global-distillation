@@ -6,7 +6,7 @@ Site:            https://global-distillation.com/
 Licence:         MIT (see https://global-distillation.com/LICENSE). Free to quote, excerpt, cite and redistribute with attribution.
 Cite as:         Global Distillation, "How frontier intelligence is compressed, priced and contested", https://global-distillation.com/, accessed <date>.
 Dataset updated: 2026-09-04 (live signals refresh daily at 06:17 UTC)
-Digest built:    from data/*.json as of 2026-12-04, by scripts/gen-llms.mjs
+Digest built:    from data/*.json as of 2026-12-05, by scripts/gen-llms.mjs
 Machine data:    https://global-distillation.com/data/ — one JSON file per section, schema at https://global-distillation.com/data/SCHEMA.md
 Q&A pairs:       https://global-distillation.com/data/answers.json
 
@@ -74,7 +74,7 @@ Page URLs:
 ================================================================================================
 
 Automatically refreshed daily at 06:17 UTC by scripts/update-data.mjs. Last refresh:
-2026-12-04T06:27:28.442Z. Endpoint: https://global-distillation.com/data/live.json.
+2026-12-05T06:25:23.291Z. Endpoint: https://global-distillation.com/data/live.json.
 
 - arXiv papers matching "knowledge distillation" (all time): 5,644 papers
 - arXiv papers matching "knowledge distillation" (last 30 days): 78 papers
@@ -94,35 +94,35 @@ Year | arXiv papers (papers)
 2025 | 1119
 2026 | 1006
 
-- Hugging Face models matching "distill": 17,548 models
+- Hugging Face models matching "distill": 17,577 models
 
 Model | Downloads, 30 days (downloads) | Likes (likes)
 ----- | ------------------------ | -------------
-deepseek-ai/DeepSeek-R1-Distill-Qwen-32B | 590087 | 1651
-deepseek-ai/DeepSeek-R1-Distill-Qwen-7B | 302502 | 938
-deepseek-ai/DeepSeek-R1-Distill-Llama-8B | 63841 | 891
-deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B | 451530 | 1636
-distilbert/distilbert-base-uncased | 4347209 | 955
-Qwen/Qwen3-8B | 5363812 | 1550
-google/gemma-3-4b-it | 1037991 | 1731
-meta-llama/Llama-3.2-3B-Instruct | 607488 | 3147
-microsoft/Phi-4-mini-instruct | 300316 | 889
-HuggingFaceTB/SmolLM3-3B | 142179 | 1087
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B | 613626 | 1651
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B | 310118 | 938
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B | 64609 | 891
+deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B | 460308 | 1637
+distilbert/distilbert-base-uncased | 4326937 | 955
+Qwen/Qwen3-8B | 5423341 | 1550
+google/gemma-3-4b-it | 1036579 | 1732
+meta-llama/Llama-3.2-3B-Instruct | 621326 | 3150
+microsoft/Phi-4-mini-instruct | 306862 | 889
+HuggingFaceTB/SmolLM3-3B | 145854 | 1088
 
 Repository | Stars (stars) | Description
 ---------- | ------------- | -----------
-huggingface/trl | 19899 | n/a
+huggingface/trl | 19904 | n/a
 arcee-ai/DistillKit | 1116 | n/a
-pytorch/torchtune | 5831 | n/a
-NVIDIA/NeMo | 18813 | n/a
-axolotl-ai-cloud/axolotl | 12769 | n/a
-unslothai/unsloth | 80744 | n/a
-hiyouga/LLaMA-Factory | 76390 | n/a
-vllm-project/vllm | 98160 | n/a
-sgl-project/sglang | 39372 | n/a
-huggingface/open-r1 | 26498 | n/a
+pytorch/torchtune | 5830 | n/a
+NVIDIA/NeMo | 18815 | n/a
+axolotl-ai-cloud/axolotl | 12772 | n/a
+unslothai/unsloth | 80915 | n/a
+hiyouga/LLaMA-Factory | 76404 | n/a
+vllm-project/vllm | 98228 | n/a
+sgl-project/sglang | 39422 | n/a
+huggingface/open-r1 | 26490 | n/a
 open-thoughts/open-thoughts | 2370 | n/a
-EleutherAI/lm-evaluation-harness | 14582 | n/a
+EleutherAI/lm-evaluation-harness | 14594 | n/a
 SafeAILab/EAGLE | 2587 | n/a
 NovaSky-AI/SkyThought | 3402 | n/a
 simplescaling/s1 | 6669 | n/a
