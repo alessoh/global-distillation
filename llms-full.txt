@@ -6,7 +6,7 @@ Site:            https://global-distillation.com/
 Licence:         MIT (see https://global-distillation.com/LICENSE). Free to quote, excerpt, cite and redistribute with attribution.
 Cite as:         Global Distillation, "How frontier intelligence is compressed, priced and contested", https://global-distillation.com/, accessed <date>.
 Dataset updated: 2026-09-04 (live signals refresh daily at 06:17 UTC)
-Digest built:    from data/*.json as of 2026-12-05, by scripts/gen-llms.mjs
+Digest built:    from data/*.json as of 2026-12-06, by scripts/gen-llms.mjs
 Machine data:    https://global-distillation.com/data/ — one JSON file per section, schema at https://global-distillation.com/data/SCHEMA.md
 Q&A pairs:       https://global-distillation.com/data/answers.json
 
@@ -74,10 +74,10 @@ Page URLs:
 ================================================================================================
 
 Automatically refreshed daily at 06:17 UTC by scripts/update-data.mjs. Last refresh:
-2026-12-05T06:25:23.291Z. Endpoint: https://global-distillation.com/data/live.json.
+2026-12-06T06:25:15.512Z. Endpoint: https://global-distillation.com/data/live.json.
 
 - arXiv papers matching "knowledge distillation" (all time): 5,644 papers
-- arXiv papers matching "knowledge distillation" (last 30 days): 78 papers
+- arXiv papers matching "knowledge distillation" (last 30 days): 71 papers
 
 Year | arXiv papers (papers)
 ---- | ---------------------
@@ -94,38 +94,38 @@ Year | arXiv papers (papers)
 2025 | 1119
 2026 | 1006
 
-- Hugging Face models matching "distill": 17,577 models
+- Hugging Face models matching "distill": 17,611 models
 
 Model | Downloads, 30 days (downloads) | Likes (likes)
 ----- | ------------------------ | -------------
-deepseek-ai/DeepSeek-R1-Distill-Qwen-32B | 613626 | 1651
-deepseek-ai/DeepSeek-R1-Distill-Qwen-7B | 310118 | 938
-deepseek-ai/DeepSeek-R1-Distill-Llama-8B | 64609 | 891
-deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B | 460308 | 1637
-distilbert/distilbert-base-uncased | 4326937 | 955
-Qwen/Qwen3-8B | 5423341 | 1550
-google/gemma-3-4b-it | 1036579 | 1732
-meta-llama/Llama-3.2-3B-Instruct | 621326 | 3150
-microsoft/Phi-4-mini-instruct | 306862 | 889
-HuggingFaceTB/SmolLM3-3B | 145854 | 1088
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B | 611691 | 1651
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B | 300040 | 938
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B | 62951 | 891
+deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B | 445911 | 1638
+distilbert/distilbert-base-uncased | 4216641 | 955
+Qwen/Qwen3-8B | 5399642 | 1551
+google/gemma-3-4b-it | 999395 | 1732
+meta-llama/Llama-3.2-3B-Instruct | 617150 | 3155
+microsoft/Phi-4-mini-instruct | 301223 | 889
+HuggingFaceTB/SmolLM3-3B | 143979 | 1088
 
 Repository | Stars (stars) | Description
 ---------- | ------------- | -----------
-huggingface/trl | 19904 | n/a
+huggingface/trl | 19905 | n/a
 arcee-ai/DistillKit | 1116 | n/a
 pytorch/torchtune | 5830 | n/a
-NVIDIA/NeMo | 18815 | n/a
-axolotl-ai-cloud/axolotl | 12772 | n/a
-unslothai/unsloth | 80915 | n/a
-hiyouga/LLaMA-Factory | 76404 | n/a
-vllm-project/vllm | 98228 | n/a
-sgl-project/sglang | 39422 | n/a
-huggingface/open-r1 | 26490 | n/a
-open-thoughts/open-thoughts | 2370 | n/a
-EleutherAI/lm-evaluation-harness | 14594 | n/a
+NVIDIA/NeMo | 18820 | n/a
+axolotl-ai-cloud/axolotl | 12775 | n/a
+unslothai/unsloth | 81318 | n/a
+hiyouga/LLaMA-Factory | 76415 | n/a
+vllm-project/vllm | 98283 | n/a
+sgl-project/sglang | 39452 | n/a
+huggingface/open-r1 | 26491 | n/a
+open-thoughts/open-thoughts | 2371 | n/a
+EleutherAI/lm-evaluation-harness | 14601 | n/a
 SafeAILab/EAGLE | 2587 | n/a
 NovaSky-AI/SkyThought | 3402 | n/a
-simplescaling/s1 | 6669 | n/a
+simplescaling/s1 | 6670 | n/a
 
 Recent news items tracked by the daily refresh:
 - 2026-11-19 — Madras School System and AI Learning Share Similarity — https://news.ycombinator.com/item?id=50556148
