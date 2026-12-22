@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://global-distillation.com/#website",
+      "url": "https://global-distillation.com/",
+      "name": "Global Distillation",
+      "description": "How frontier intelligence is compressed, priced and contested. AI model distillation examined from academic, financial, political, company, developer and customer perspectives, with a library of methods.",
+      "inLanguage": "en",
+      "license": "https://opensource.org/licenses/MIT",
+      "publisher": {
+        "@id": "https://global-distillation.com/#org"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://global-distillation.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": [
+        "Organization",
+        "Project"
+      ],
+      "@id": "https://global-distillation.com/#org",
+      "name": "Global Distillation",
+      "url": "https://global-distillation.com/",
+      "description": "How frontier intelligence is compressed, priced and contested. AI model distillation examined from academic, financial, political, company, developer and customer perspectives, with a library of methods.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://global-distillation.com/assets/favicon.svg"
+      },
+      "sameAs": [
+        "https://github.com/alessoh/global-distillation"
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AI-Hive"
+      },
+      "email": "info@hpeteralesso.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "editorial and corrections",
+        "email": "info@hpeteralesso.com",
+        "url": "https://global-distillation.com/about",
+        "availableLanguage": "en"
+      }
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://global-distillation.com/about#webpage",
+      "url": "https://global-distillation.com/about",
+      "name": "About Global Distillation",
+      "description": "Global Distillation is a public, sourced reference on AI model distillation, published by AI-Hive.",
+      "inLanguage": "en",
+      "license": "https://opensource.org/licenses/MIT",
+      "isPartOf": {
+        "@id": "https://global-distillation.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Knowledge distillation",
+        "sameAs": "https://en.wikipedia.org/wiki/Knowledge_distillation"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://global-distillation.com/assets/og.png",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://global-distillation.com/about#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://global-distillation.com/#org"
+      },
+      "dateModified": "2026-12-22"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://global-distillation.com/about#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Global Distillation",
+          "item": "https://global-distillation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://global-distillation.com/about"
+        }
+      ]
+    }
+  ]
+}

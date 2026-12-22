@@ -36,7 +36,19 @@
       },
       "sameAs": [
         "https://github.com/alessoh/global-distillation"
-      ]
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AI-Hive"
+      },
+      "email": "info@hpeteralesso.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "editorial and corrections",
+        "email": "info@hpeteralesso.com",
+        "url": "https://global-distillation.com/about",
+        "availableLanguage": "en"
+      }
     },
     {
       "@type": "WebPage",
@@ -63,7 +75,7 @@
       "breadcrumb": {
         "@id": "https://global-distillation.com/academic#breadcrumb"
       },
-      "dateModified": "2026-09-04"
+      "dateModified": "2026-12-22"
     },
     {
       "@type": "BreadcrumbList",
@@ -97,8 +109,8 @@
       },
       "inLanguage": "en",
       "license": "https://opensource.org/licenses/MIT",
-      "datePublished": "2026-09-04",
-      "dateModified": "2026-09-04",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
       "isPartOf": {
         "@id": "https://global-distillation.com/#website"
       },
@@ -381,8 +393,8 @@
       "publisher": {
         "@id": "https://global-distillation.com/#org"
       },
-      "dateModified": "2026-09-04",
-      "temporalCoverage": "2006-08-20/2026-09-04",
+      "dateModified": "2026-12-22",
+      "temporalCoverage": "2006-08-20/2026-12-22",
       "includedInDataCatalog": {
         "@id": "https://global-distillation.com/data/#catalog"
       },

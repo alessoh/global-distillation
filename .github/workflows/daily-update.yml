@@ -75,7 +75,7 @@ jobs:
         run: |
           git add data/live.json llms.txt llms-full.txt data/answers.json sitemap.xml robots.txt
           git add index.html assets/schema
-          git add overview academic financial political company developer customer library timeline compare methodology
+          git add overview academic financial political company developer customer library timeline compare methodology about
           if git diff --cached --quiet; then
             echo "no data or generated-file changes; nothing to commit"
             exit 0

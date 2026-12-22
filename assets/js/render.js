@@ -5612,6 +5612,68 @@ export function renderMethodology(el, ctx) {
 }
 
 /* ============================================================================
+   14b. renderAbout
+   ========================================================================== */
+
+/**
+ * The About page: who publishes the site, its mission, and how to reach the
+ * publisher. Every word comes from data/about.json, which scripts/prerender.mjs
+ * reads too, so the crawlable copy and the interactive copy cannot drift.
+ */
+export function renderAbout(el, ctx) {
+  disposeCharts();
+  CHART_SPECS.clear();
+  const a = (ctx && ctx.about) || null;
+  if (!a) {
+    el.innerHTML = '<section class="section" data-perspective="about"><header class="section__head"><div>' +
+      '<h1 class="section__title">About Global Distillation</h1>' +
+      '<p class="section__standfirst">This page could not be loaded. The publisher and contact details are in ' +
+      '<a href="/data/about.json">data/about.json</a>.</p></div></header></section>';
+    return;
+  }
+  const parent = (a.publisher && a.publisher.parent && a.publisher.parent.name) || '';
+  const email = (a.contact && a.contact.email) || '';
+  const mail = email ? '<a href="mailto:' + esc(email) + '">' + esc(email) + '</a>' : '';
+
+  const facts = {
+    id: 'about-facts',
+    title: 'At a glance',
+    description: 'The publisher, how to reach it, and the terms the work is offered on.',
+    columns: [
+      { key: 'item', label: 'Item', type: 'text' },
+      { key: 'detail', label: 'Detail', type: 'text' },
+    ],
+    rows: (a.facts || []).map((f) => ({ item: f.item, detail: f.detail })),
+    notes: '',
+    sources: [],
+  };
+
+  el.innerHTML = '<section class="section" data-perspective="about">' +
+    '<header class="section__head"><div>' +
+    '<p class="eyebrow"><span class="eyebrow__dot"></span>About' +
+    (parent ? ' · Published by ' + esc(parent) : '') + '</p>' +
+    '<h1 class="section__title">' + esc(a.title || 'About Global Distillation') + '</h1>' +
+    '<p class="section__standfirst">' + esc(a.standfirst || '') + '</p>' +
+    '</div></header>' +
+    '<div class="prose">' +
+    (a.sections || []).map((s) =>
+      '<div class="prose__block"><h2 class="prose__head">' + esc(s.heading) + '</h2>' +
+      (s.paragraphs || []).map((p) => '<p>' + esc(p) + '</p>').join('') +
+      (/^contact$/i.test(String(s.heading || '').trim()) && mail
+        ? '<p class="prose__contact">Email: ' + mail + '</p>' : '') +
+      '</div>').join('') +
+    '</div>' +
+    '<div class="panel-stack">' + renderTable(facts) + '</div>' +
+    '<p class="prose__more"><a class="btn--link" href="/methodology">How this compendium is built</a></p>' +
+    '</section>';
+
+  wireDelegates();
+  enhanceTables(el);
+  markScrollers(el);
+  syncRailSourceCount(0, 'sources catalogued');
+}
+
+/* ============================================================================
    15. Delegated interaction: sorting, filtering, segmented controls
    ========================================================================== */
 

@@ -1,16 +1,16 @@
 {
   "perspective": "political",
   "title": "Is AI distillation legal? Policy, export controls and the geopolitical fight",
-  "updated": "2026-09-04",
+  "updated": "2026-12-22",
   "summary": "Between January 2025 and September 2026, model distillation went from an obscure machine-learning technique to a named object of US national security policy. It began when OpenAI and Microsoft said they had evidence a DeepSeek-linked group had pulled data through OpenAI's API, and White House AI czar David Sacks said there was 'substantial evidence' DeepSeek had distilled OpenAI models. It escalated through OpenAI's March 2025 OSTP filing calling DeepSeek 'state-subsidized' and 'state-controlled,' Anthropic's September 2025 ban on entities majority-controlled from China, and a February 2026 wave of disclosures in which OpenAI, Google and Anthropic each published evidence of large-scale extraction campaigns. It became formal policy in April 2026 with OSTP memorandum NSTM-4 on 'adversarial distillation,' a State Department demarche cable, and H.R. 8283, which would create a public 'AI Model Extraction Attackers List' — followed by NSPM-11 in June, Anthropic's letter alleging a 28.8-million-exchange Alibaba campaign, and Treasury Secretary Bessent's July 2026 sanctions threat. Underneath the geopolitics sits an unresolved legal question: the strongest theory against distillation is breach of contract, not copyright or trade secret, and critics from ITIF to the Institute for Law & AI warn that building export controls and sanctions on top of private terms of service is a shaky foundation.",
   "stats": [
     {
       "label": "Claude exchanges in largest disclosed campaign",
-      "value": 28800000,
+      "value": 151000000,
       "unit": "exchanges",
-      "delta": "vs 16M disclosed in Feb 2026",
-      "note": "Anthropic's June 10, 2026 letter to Senate Banking alleges Alibaba/Qwen-affiliated operators ran 28.8M+ exchanges between Apr 22 and Jun 5, 2026",
-      "source": "https://d1e00ek4ebabms.cloudfront.net/production/uploaded-files/Anthropic%20letter%20Alibaba%E3%83%BBJun%2010%202026%20-ba307cab-ccb4-43f1-88c0-515f29694678.pdf"
+      "delta": "vs 28.8M disclosed in June 2026",
+      "note": "Anthropic's 10 September 2026 threat report attributes more than 151M exchanges to an Alibaba campaign between May and July 2026, peaking near 3M a day across more than 3,500 accounts. Anthropic's own attribution, not independently verified.",
+      "source": "https://www.anthropic.com/threat-intelligence-report-september-2026"
     },
     {
       "label": "Fraudulent accounts alleged (Alibaba campaign)",
@@ -25,7 +25,7 @@
       "value": 43,
       "unit": "yeas (43-0)",
       "delta": "unanimous",
-      "note": "Deterring American AI Model Theft Act of 2026 ordered reported April 22, 2026; not yet passed the full House as of Sept 2026",
+      "note": "Deterring American AI Model Theft Act of 2026 ordered reported April 22, 2026. It has not passed as a standalone bill; its Senate counterpart, the BLADE Act, was carried in S. 6088, which the Senate passed on 20 December and the House on 21 December 2026.",
       "source": "https://www.congress.gov/119/meeting/house/119191/documents/HMKP-119-FA00-20260422-SD002.pdf"
     },
     {
@@ -205,6 +205,20 @@
         "https://www.deeplearning.ai/the-batch/inside-the-gray-market-for-llm-access",
         "https://www.govinfo.gov/content/pkg/BILLS-119hr8283ih/pdf/BILLS-119hr8283ih.pdf"
       ]
+    },
+    {
+      "title": "Congress passed distillation provisions in December 2026, but they are not yet law",
+      "detail": "After the FY2027 defence bill failed in the House three times in a week, its export-control titles were split out as the Export Controls Modernization Act (S. 6088). The Senate passed it by unanimous consent on 20 December and the House 331 to 0 on 21 December. The package includes the BLADE Act, the Senate's distillation bill. The version negotiated for the defence bill is narrower than either original bill: it requires industrial scale, makes sanctions discretionary rather than mandatory, and excludes terms-of-service breaches alone and research or benchmarking. The White House had not said whether the President would sign, and the bill was unsigned on 22 December 2026.",
+      "audience": [
+        "political",
+        "company"
+      ],
+      "sources": [
+        "https://clerk.house.gov/evs/2026/roll366.xml",
+        "https://timewell.jp/en/columns/ndaa-fy2027-ecra-penalties-ai-distillation",
+        "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/",
+        "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      ]
     }
   ],
   "tables": [
@@ -365,7 +379,7 @@
     {
       "id": "us-bills-tracker",
       "title": "US federal bills touching distillation, Chinese AI and chip flows (119th Congress)",
-      "description": "Every bill tracked here is from the 119th Congress (2025-2026). Status as of September 2026.",
+      "description": "Every bill tracked here is from the 119th Congress (2025-2026). Status as of 22 December 2026.",
       "columns": [
         {
           "key": "bill",
@@ -400,13 +414,31 @@
       ],
       "rows": [
         {
+          "bill": "Export Controls Modernization Act",
+          "number": "S. 6088",
+          "sponsor": "Sen. Cotton (R-AR)",
+          "introduced": "2026-12",
+          "status": "Passed Senate by unanimous consent 2026-12-20; passed House 331-0 2026-12-21; awaiting signature",
+          "relevance": "Direct: carries the BLADE Act distillation provisions alongside the AI Overwatch, Chip Security and MATCH Acts",
+          "_source": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
           "bill": "Deterring American AI Model Theft Act of 2026",
           "number": "H.R. 8283",
           "sponsor": "Rep. Huizenga (R-MI)",
           "introduced": "2026-04-15",
-          "status": "Reported by House Foreign Affairs 43-0",
+          "status": "Reported by House Foreign Affairs 43-0; not passed standalone",
           "relevance": "Direct: defines 'model extraction attack', creates public attackers list, authorises IEEPA sanctions and Entity Listing",
           "_source": "https://www.congress.gov/bill/119th-congress/house-bill/8283/text"
+        },
+        {
+          "bill": "Blocking Large-scale Adversarial Distillation Efforts (BLADE) Act",
+          "number": "S. 5252",
+          "sponsor": "Sen. Hagerty (R-TN)",
+          "introduced": "2026-08-05",
+          "status": "Referred to Banking; provisions carried in S. 6088",
+          "relevance": "Direct: Commerce assessment of model extraction attacks, Entity List additions and sanctions; the Senate counterpart to H.R. 8283",
+          "_source": "https://www.congress.gov/bill/119th-congress/senate-bill/5252/text"
         },
         {
           "bill": "Decoupling America's AI Capabilities from China Act",
@@ -440,7 +472,7 @@
           "number": "S. 1705",
           "sponsor": "Sen. Cotton (R-AR)",
           "introduced": "2025-05-08",
-          "status": "Referred to Banking",
+          "status": "Referred to Banking; text carried in S. 6088, passed by both chambers 2026-12-20/21",
           "relevance": "Upstream: location verification on exported AI chips limits compute available for distillation training",
           "_source": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
         },
@@ -449,7 +481,7 @@
           "number": "H.R. 3447",
           "sponsor": "Rep. Huizenga (R-MI)",
           "introduced": "2025-05-15",
-          "status": "Reported by House Foreign Affairs 42-0 (2026-03-26)",
+          "status": "Reported by House Foreign Affairs 42-0 (2026-03-26); text carried in S. 6088, passed by both chambers 2026-12-20/21",
           "relevance": "Upstream: same location-verification mandate; not enacted",
           "_source": "https://www.congress.gov/bill/119th-congress/house-bill/3447"
         },
@@ -472,7 +504,7 @@
           "_source": "https://science.house.gov/2026/6/h-r-9363-ai-security-and-innovation-act"
         }
       ],
-      "notes": "GAIN AI Act status confirmed by reporting that the final FY2026 NDAA, signed 2025-12-18, excluded it.",
+      "notes": "GAIN AI Act status confirmed by reporting that the final FY2026 NDAA, signed 2025-12-18, excluded it. S. 6088 had not been signed as of 22 December 2026. Its sponsor and the 331-0 House vote are from press and committee accounts of the floor action; the bill text was not yet on Congress.gov when this table was revised.",
       "sources": [
         "https://www.congress.gov/bill/119th-congress/house-bill/8283/text",
         "https://www.nextgov.com/policy/2025/12/bill-prioritizing-american-customers-ai-chips-not-expected-make-it-final-ndaa-sources-say/409920/",
@@ -1004,12 +1036,16 @@
             },
             {
               "x": "2026 Q3",
+              "y": 10
+            },
+            {
+              "x": "2026 Q4",
               "y": 6
             }
           ]
         }
       ],
-      "notes": "Counts are computed strictly from the entries in this dashboard's own timeline[] — one point per event, no other inclusion rule — so every bar can be reproduced by filtering the timeline by quarter. Not an exhaustive census of AI policy activity. Quarters with zero catalogued events are omitted. 2026 Q3 runs only to September 4, 2026.",
+      "notes": "Counts are computed strictly from the entries in this dashboard's own timeline[] — one point per event, no other inclusion rule — so every bar can be reproduced by filtering the timeline by quarter. Not an exhaustive census of AI policy activity. Quarters with zero catalogued events are omitted. 2026 Q4 runs to December 22, 2026.",
       "sources": [
         "https://www.justsecurity.org/137498/diagnosis-deterrence-us-response-distillation/",
         "https://www.congress.gov/bill/119th-congress/house-bill/8283/text"
@@ -1213,13 +1249,36 @@
               "y": 28800000
             }
           ]
+        },
+        {
+          "name": "September 10, 2026 threat report",
+          "data": [
+            {
+              "x": "DeepSeek",
+              "y": 12100000
+            },
+            {
+              "x": "Moonshot AI",
+              "y": 23000000
+            },
+            {
+              "x": "Alibaba / Qwen-affiliated operators",
+              "y": 151000000
+            },
+            {
+              "x": "Zhipu AI (Z.ai)",
+              "y": 3400000
+            }
+          ]
         }
       ],
-      "notes": "Figures are Anthropic's own attributions and have not been independently verified or adjudicated. The February set totals over 16 million exchanges across approximately 24,000 fraudulent accounts; the Alibaba campaign is dated April 22 to June 5, 2026 and used nearly 25,000 accounts. Alibaba denies using proprietary model outputs to train its models.",
+      "notes": "Figures are Anthropic's own attributions and have not been independently verified or adjudicated. The February set totals over 16 million exchanges across approximately 24,000 fraudulent accounts; the Alibaba campaign is dated April 22 to June 5, 2026 and used nearly 25,000 accounts. Alibaba denies using proprietary model outputs to train its models. The September 2026 set covers May to July 2026 for Alibaba and Moonshot, 14 days in July for DeepSeek, and a shorter window for Zhipu; each figure is a lower bound stated by Anthropic as \"more than\".",
       "sources": [
         "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
         "https://d1e00ek4ebabms.cloudfront.net/production/uploaded-files/Anthropic%20letter%20Alibaba%E3%83%BBJun%2010%202026%20-ba307cab-ccb4-43f1-88c0-515f29694678.pdf",
-        "https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html"
+        "https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html",
+        "https://www.anthropic.com/threat-intelligence-report-september-2026",
+        "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/"
       ]
     },
     {
@@ -1231,8 +1290,16 @@
       "unit": "stage",
       "series": [
         {
-          "name": "Furthest stage reached as of 2026-09-04",
+          "name": "Furthest stage reached as of 2026-12-22",
           "data": [
+            {
+              "x": "S. 6088 Export Controls Modernization",
+              "y": 3
+            },
+            {
+              "x": "S. 5252 BLADE",
+              "y": 1
+            },
             {
               "x": "H.R. 8283 Model Theft",
               "y": 2
@@ -1268,11 +1335,13 @@
           ]
         }
       ],
-      "notes": "S. 3150 scores 3 because the GAIN AI Act passed the Senate as an amendment to the FY2026 NDAA on October 9, 2025 — but it was stripped in conference and the enacted NDAA excludes it, so no bill in this set has reached stage 4.",
+      "notes": "S. 3150 scores 3 because the GAIN AI Act passed the Senate as an amendment to the FY2026 NDAA on October 9, 2025 — but it was stripped in conference and the enacted NDAA excludes it, so no bill in this set has reached stage 4. S. 6088 scores 3 although it has passed both chambers, because it had not been signed as of 22 December 2026. S. 5252 scores 1 as a standalone bill; its provisions travelled inside S. 6088.",
       "sources": [
         "https://www.congress.gov/bill/119th-congress/house-bill/8283/text",
         "https://www.congress.gov/bill/119th-congress/house-bill/3447",
-        "https://www.nextgov.com/policy/2025/12/bill-prioritizing-american-customers-ai-chips-not-expected-make-it-final-ndaa-sources-say/409920/"
+        "https://www.nextgov.com/policy/2025/12/bill-prioritizing-american-customers-ai-chips-not-expected-make-it-final-ndaa-sources-say/409920/",
+        "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/",
+        "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
       ]
     },
     {
@@ -1641,6 +1710,76 @@
       "detail": "The AI Office can now request information and documentation, obtain model access for evaluation, require corrective measures, and fine GPAI providers up to EUR 15 million or 3% of global turnover. Its stated preferred first tool remains technical compliance dialogues.",
       "category": "policy",
       "source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1714"
+    },
+    {
+      "date": "2026-09-08",
+      "title": "NSA, CISA and FBI issue a joint advisory naming six China-based labs",
+      "detail": "Advisory AA26-251A says DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.ai have run industrial-scale distillation campaigns against Claude, GPT, Gemini and Grok models since at least late 2024, extracting billions of tokens. It puts an allegation previously made by the labs and the White House into a formal advisory from intelligence and cyber agencies. It recommends stronger identity checks, behavioural detection and altering responses to suspected distillers. A Chinese embassy spokesman rejected the claims.",
+      "category": "policy",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a"
+    },
+    {
+      "date": "2026-09-10",
+      "title": "Anthropic's threat report attributes 151 million exchanges to an Alibaba campaign",
+      "detail": "The 154-page report, covering December 2025 to August 2026, describes distillation campaigns by seven China-based labs. Anthropic attributes more than 151 million exchanges to Alibaba between May and July 2026, peaking near 3 million a day across more than 3,500 accounts it calls fraudulent, and calls it the largest distillation attack it has measured. It attributes more than 23 million exchanges to Moonshot, more than 12.1 million over 14 days in July to DeepSeek, and more than 3.4 million to Zhipu. These are Anthropic's own attributions; press tallies of the total range from about 190 to 200 million.",
+      "category": "legal",
+      "source": "https://www.anthropic.com/threat-intelligence-report-september-2026"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "Trump and Xi agree an AI dialogue and an incident channel; distillation is left out",
+      "detail": "At their Washington meeting the two governments agreed to open a US-China AI dialogue, with a follow-up meeting scheduled for November, and to set up a bilateral channel for AI incidents. The Council on Foreign Relations' account of the outcomes records no agreement on distillation, despite calls for Washington to raise it.",
+      "category": "policy",
+      "source": "https://www.cfr.org/articles/the-limits-of-trump-and-xis-photo-op-summit"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "OpenAI attributes a reasoning-extraction campaign to individuals associated with Moonshot",
+      "detail": "OpenAI reports a campaign that began on 1 July, peaked on 24 and 25 July with about 16,000 requests from more than 4,000 users, and was fully disrupted by 28 July. The operators copied encrypted reasoning from one conversation into another and asked a model to decrypt it. OpenAI counts these as attempts, not successes, and says it is unclear whether a single actor ran all of them. It closed the replay pathway and shared findings through the Frontier Model Forum.",
+      "category": "legal",
+      "source": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "The Information: DeepSeek and Moonshot relied on GPT-6 Astra outputs for their latest models",
+      "detail": "Citing people with direct knowledge, The Information reports that DeepSeek's V4.1-Flash update of 17 October and Moonshot's Kimi K3.1 Pro were trained heavily on outputs from OpenAI's GPT-6 Astra. Reuters carried the report the next day. No logs or volumes have been published and none of the three companies has confirmed it, so it stands as a single-outlet report from unnamed sources.",
+      "category": "legal",
+      "source": "https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/"
+    },
+    {
+      "date": "2026-11",
+      "title": "Berkeley Technology Law Journal: no existing doctrine cleanly reaches API-output distillation",
+      "detail": "A survey of copyright, trade secret, contract and computer-fraud law finds four partial answers and no complete one: model outputs are often not copyrightable, and a competitor can route queries through intermediaries to avoid a contract with the provider. It notes that both distillation bills were still in committee at the time of writing.",
+      "category": "legal",
+      "source": "https://btlj.org/2026/11/learning-or-extraction-the-legal-gray-zone-of-ai-model-distillation/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The Information: Chinese developers shift distillation efforts to Google's Gemini 4",
+      "detail": "After Anthropic and OpenAI tightened their defences, Chinese AI developers turned to Gemini 4 Carbon and Neon, according to The Information, which does not name the firms. Google DeepMind is reported to be banning suspicious accounts and preparing further measures, and staff at Chinese developers say the gains so far are limited. The report suggests that defences at one lab displace extraction to the next rather than ending it.",
+      "category": "legal",
+      "source": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "House fails to pass the FY2027 NDAA that carried the BLADE distillation provisions",
+      "detail": "A motion to suspend the rules and pass H.R. 11244 fails 205 to 216, well short of two thirds, after two rules for the bill had already been voted down. The compromise text released on 8 December carried the BLADE Act as a subtitle: a presidential assessment of model extraction attacks within 90 days, a public AI Model Extraction Attackers List, an Entity List decision within 210 days and discretionary sanctions on fraudulent account network providers. The failure sends the export-control and distillation provisions looking for another vehicle.",
+      "category": "policy",
+      "source": "https://clerk.house.gov/evs/2026/roll366.xml"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Senate passes an export-control package that includes the BLADE Act",
+      "detail": "In a weekend session the Senate passes the Export Controls Modernization Act (S. 6088) by unanimous consent. Bloomberg reports that it bundles the AI Overwatch Act, the Chip Security Act and the MATCH Act with the BLADE Act on distillation, all lifted from the stalled defence bill. It is the first time either chamber has passed distillation legislation.",
+      "category": "policy",
+      "source": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "House passes the export-control package 331 to 0, sending it to the President",
+      "detail": "The House clears S. 6088 without amendment under suspension of the rules, so the Senate does not need to act again. The bill goes to President Trump, and the White House had not said whether he would sign it. As of 22 December 2026 it has not been signed, so the distillation provisions are passed by Congress but not yet law.",
+      "category": "policy",
+      "source": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
     }
   ],
   "glossary": [
@@ -2409,10 +2548,119 @@
       "publisher": "Anthropic",
       "date": "2025",
       "type": "docs"
+    },
+    {
+      "title": "Advisory AA26-251A: China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies",
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+      "publisher": "CISA, NSA and FBI",
+      "date": "2026-09-08",
+      "type": "docs"
+    },
+    {
+      "title": "Detecting and countering misuse of AI: September 2026",
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "publisher": "Anthropic",
+      "date": "2026-09-10",
+      "type": "blog"
+    },
+    {
+      "title": "The Limits of Trump and Xi's Photo-Op Summit",
+      "url": "https://www.cfr.org/articles/the-limits-of-trump-and-xis-photo-op-summit",
+      "publisher": "Council on Foreign Relations",
+      "date": "2026-09-27",
+      "type": "news"
+    },
+    {
+      "title": "Disrupting a coordinated model-distillation campaign",
+      "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
+      "publisher": "OpenAI",
+      "date": "2026-09-30",
+      "type": "blog"
+    },
+    {
+      "title": "DeepSeek, Moonshot used OpenAI's GPT-6 Astra to train latest models, The Information reports",
+      "url": "https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/",
+      "publisher": "Reuters",
+      "date": "2026-10-29",
+      "type": "news"
+    },
+    {
+      "title": "Learning or Extraction? The Legal Gray Zone of AI Model Distillation",
+      "url": "https://btlj.org/2026/11/learning-or-extraction-the-legal-gray-zone-of-ai-model-distillation/",
+      "publisher": "Berkeley Technology Law Journal",
+      "date": "2026-11",
+      "type": "news"
+    },
+    {
+      "title": "Google's Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down",
+      "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+      "publisher": "The Information",
+      "date": "2026-12-02",
+      "type": "news"
+    },
+    {
+      "title": "Roll Call 366: H.R. 11244, National Defense Authorization Act for Fiscal Year 2027, motion to suspend the rules and pass",
+      "url": "https://clerk.house.gov/evs/2026/roll366.xml",
+      "publisher": "Clerk of the U.S. House of Representatives",
+      "date": "2026-12-16",
+      "type": "law"
+    },
+    {
+      "title": "AI chip export controls pass US Senate in measure aimed at China",
+      "url": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/",
+      "publisher": "Bloomberg via The Spokesman-Review",
+      "date": "2026-12-20",
+      "type": "news"
+    },
+    {
+      "title": "House unanimously passes chip export control package after Senate does the same",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "publisher": "ABC News",
+      "date": "2026-12-21",
+      "type": "news"
+    },
+    {
+      "title": "Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek",
+      "url": "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/",
+      "publisher": "TechCrunch",
+      "date": "2026-09-10",
+      "type": "news"
+    },
+    {
+      "title": "NDAA Deal Would Raise ECRA Civil Penalty Cap and Target AI Distillation",
+      "url": "https://timewell.jp/en/columns/ndaa-fy2027-ecra-penalties-ai-distillation",
+      "publisher": "TIMEWELL",
+      "date": "2026-12-12",
+      "type": "news"
+    },
+    {
+      "title": "S. 5252, BLADE Act (119th Congress)",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5252/text",
+      "publisher": "Congress.gov",
+      "date": "2026-08-05",
+      "type": "law"
     }
   ],
   "extras": {
     "policies": [
+      {
+        "jurisdiction": "United States",
+        "name": "Export Controls Modernization Act (S. 6088), including the BLADE Act",
+        "status": "Passed Senate by unanimous consent 2026-12-20 and House 331-0 2026-12-21; awaiting signature as of 2026-12-22",
+        "date": "2026-12-20",
+        "whatItSays": "A package lifted from the failed FY2027 defence bill. It combines the AI Overwatch Act, the Chip Security Act, the MATCH Act and an export-control penalty increase with the BLADE Act on distillation. In the form negotiated for the defence bill, the BLADE provisions require a presidential assessment of model extraction attacks within 90 days, a public AI Model Extraction Attackers List kept by Commerce, an Entity List decision within 210 days and discretionary IEEPA sanctions on fraudulent account network providers.",
+        "distillationRelevance": "The first distillation legislation to pass either chamber of Congress. The negotiated text requires industrial scale, excludes terms-of-service violations alone and excludes research and benchmarking, which narrows it to organised extraction rather than ordinary distillation.",
+        "source": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/"
+      },
+      {
+        "jurisdiction": "United States",
+        "name": "Joint Cybersecurity Advisory AA26-251A (NSA, CISA, FBI)",
+        "status": "Published",
+        "date": "2026-09-08",
+        "whatItSays": "Names DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.ai as running industrial-scale distillation campaigns against US frontier models since at least late 2024, routed through fraudulent accounts, proxy services and third-party aggregators, and says the Chinese government is likely aware of them.",
+        "distillationRelevance": "Moves the allegation from company blog posts and a White House memorandum into a formal intelligence-community advisory, and gives AI providers a government-endorsed list of mitigations: identity verification, behavioural and infrastructure-level detection, altered responses to suspected distillers and intelligence sharing.",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a"
+      },
       {
         "jurisdiction": "United States",
         "name": "OSTP Memorandum NSTM-4, Adversarial Distillation of American AI Models",
@@ -2434,7 +2682,7 @@
       {
         "jurisdiction": "United States",
         "name": "H.R. 8283, Deterring American AI Model Theft Act of 2026",
-        "status": "Reported by House Foreign Affairs 43-0; not enacted",
+        "status": "Reported by House Foreign Affairs 43-0; not passed as a standalone bill",
         "date": "2026-04-15",
         "whatItSays": "Defines 'model extraction attack', 'closed-source AI model', 'entity of concern', 'country of concern' (PRC including Hong Kong and Macau, Russia, and designated Country Group D:5 states) and 'fraudulent account network provider'. Requires an executive assessment within 180 days, creates a public AI Model Extraction Attackers List maintained by the Secretary of State, and authorises IEEPA sanctions and Entity List designation.",
         "distillationRelevance": "The core proposed statute. Its Sense of Congress expressly preserves authorized model training that adheres to terms of service as legitimate research, distinguishing it from extraction attacks.",
@@ -2479,7 +2727,7 @@
       {
         "jurisdiction": "United States",
         "name": "Chip Security Act (H.R. 3447 / S. 1705)",
-        "status": "H.R. 3447 reported 42-0 on 2026-03-26; not enacted",
+        "status": "Carried in S. 6088, passed by both chambers 2026-12-20/21; awaiting signature",
         "date": "2025-05-08",
         "whatItSays": "Would require Commerce, within 180 days, to mandate chip security mechanisms implementing location verification on covered integrated circuits before export, reexport or in-country transfer, with reporting when a chip is detected outside its licensed location.",
         "distillationRelevance": "Targets smuggling, the alleged compute channel behind DeepSeek V4 and Moonshot's infrastructure claims.",
@@ -2765,6 +3013,42 @@
         "evidence": "Official statements to press; no documentation published",
         "outcome": "Nvidia called the claim farfetched; the V4 preview released April 24, 2026 was notable for being optimised for Huawei Ascend silicon",
         "source": "https://www.technologyreview.com/2026/04/24/1136422/why-deepseeks-v4-matters/"
+      },
+      {
+        "date": "2026-09-10",
+        "accuser": "Anthropic",
+        "accused": "Alibaba, Moonshot AI, DeepSeek, Zhipu AI and three other China-based labs",
+        "claim": "Seven labs ran distillation campaigns against Claude; Alibaba alone accounts for more than 151 million exchanges between May and July 2026",
+        "evidence": "Anthropic's September 2026 threat intelligence report: account clustering, a shared fixed prompt used to extract chain of thought, and relayed customer requests",
+        "outcome": "Accounts banned. Beijing had called the related US advisory groundless the day before; no litigation filed",
+        "source": "https://www.anthropic.com/threat-intelligence-report-september-2026"
+      },
+      {
+        "date": "2026-09-30",
+        "accuser": "OpenAI",
+        "accused": "Individuals associated with Moonshot AI",
+        "claim": "A July 2026 campaign tried to extract protected model reasoning, peaking at about 16,000 requests from more than 4,000 users on 24 and 25 July",
+        "evidence": "OpenAI's own telemetry; it counts attempts rather than successes and says it is unclear whether one actor ran the whole campaign",
+        "outcome": "Accounts banned or restricted and the reasoning-replay pathway closed by 28 July 2026",
+        "source": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/"
+      },
+      {
+        "date": "2026-10-28",
+        "accuser": "The Information (unnamed sources)",
+        "accused": "DeepSeek and Moonshot AI",
+        "claim": "DeepSeek V4.1-Flash and Kimi K3.1 Pro were trained heavily on outputs from OpenAI's GPT-6 Astra",
+        "evidence": "People with direct knowledge, as reported; no logs, account details or volumes published",
+        "outcome": "Unconfirmed by OpenAI, DeepSeek or Moonshot",
+        "source": "https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/"
+      },
+      {
+        "date": "2026-12-02",
+        "accuser": "The Information (unnamed sources)",
+        "accused": "Unnamed Chinese AI developers",
+        "claim": "Distillation efforts moved to Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI tightened defences",
+        "evidence": "People with direct knowledge, as reported; the developers are not named",
+        "outcome": "Google DeepMind reported to be banning suspicious accounts; gains described as limited",
+        "source": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack"
       }
     ]
   }

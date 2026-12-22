@@ -5,7 +5,9 @@ GLOBAL DISTILLATION — FULL TEXT DIGEST
 Site:            https://global-distillation.com/
 Licence:         MIT (see https://global-distillation.com/LICENSE). Free to quote, excerpt, cite and redistribute with attribution.
 Cite as:         Global Distillation, "How frontier intelligence is compressed, priced and contested", https://global-distillation.com/, accessed <date>.
-Dataset updated: 2026-09-04 (live signals refresh daily at 06:17 UTC)
+Publisher:       Global Distillation, a project of AI-Hive (parent company). https://global-distillation.com/about
+Contact:         info@hpeteralesso.com
+Dataset updated: 2026-12-22 (live signals refresh daily at 06:17 UTC)
 Digest built:    from data/*.json as of 2026-12-22, by scripts/gen-llms.mjs
 Machine data:    https://global-distillation.com/data/ — one JSON file per section, schema at https://global-distillation.com/data/SCHEMA.md
 Q&A pairs:       https://global-distillation.com/data/answers.json
@@ -68,6 +70,7 @@ Page URLs:
   Timeline:       https://global-distillation.com/timeline
   Compare:        https://global-distillation.com/compare
   Methodology:    https://global-distillation.com/methodology
+  About:          https://global-distillation.com/about
 
 ================================================================================================
 2. LIVE SIGNALS (REFRESHED DAILY)
@@ -156,8 +159,8 @@ Recent news items tracked by the daily refresh:
 
 Page:    https://global-distillation.com/academic
 Data:    https://global-distillation.com/data/academic.json
-Updated: 2026-09-04
-Content: 8 key figures, 6 tables, 6 charts, 37 dated events, 22 glossary terms, 48 sources
+Updated: 2026-12-22
+Content: 8 key figures, 6 tables, 6 charts, 40 dated events, 22 glossary terms, 51 sources
 
 SUMMARY
 --------
@@ -741,7 +744,7 @@ METHODOLOGY NOTES
   render inline `_source` values as well for completeness.
 
 
-TIMELINE OF THIS PERSPECTIVE (37 EVENTS)
+TIMELINE OF THIS PERSPECTIVE (40 EVENTS)
 ----------------------------------------
 
 2006-08-20 | research | Buciluă, Caruana & Niculescu-Mizil: Model Compression
@@ -781,9 +784,12 @@ TIMELINE OF THIS PERSPECTIVE (37 EVENTS)
 2026-04-26 | research | DeepSeek-V4 replaces mixed RL with on-policy distillation
 2026-06-12 | research | Nemotron 3 Ultra introduces multi-teacher on-policy distillation
 2026-07-08 | research | A community survey reports distillation across the 2026 frontier
+2026-09 | research | 'Distillation Defenses Easily Break After Reinforcement Learning'
+2026-11 | research | 'Fingerprinting the Dispatchers behind Distributed Model Extraction'
+2026-12 | research | Study uses ByteDance as a control to estimate what distillation is worth
 
 
-SOURCES CITED BY THIS SECTION (48)
+SOURCES CITED BY THIS SECTION (51)
 ----------------------------------
 
 [1] Distilling the Knowledge in a Neural Network — arXiv (Hinton, Vinyals, Dean), 2015-03-09 (paper)
@@ -882,6 +888,12 @@ SOURCES CITED BY THIS SECTION (48)
     https://github.com/huggingface/open-r1
 [48] Contrastive Representation Distillation — arXiv (MIT / Google Research), 2019-10-23 (paper)
     https://arxiv.org/abs/1910.10699
+[49] Distillation Defenses Easily Break After Reinforcement Learning — arXiv, 2026-09 (paper)
+    https://arxiv.org/abs/2609.35699
+[50] Fingerprinting the Dispatchers behind Distributed Model Extraction — arXiv, 2026-11 (paper)
+    https://arxiv.org/abs/2611.06661
+[51] Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study — arXiv, 2026-12 (paper)
+    https://arxiv.org/abs/2612.11833
 
 ================================================================================================
 4. FINANCIAL PERSPECTIVE — WHAT IT COSTS TO DISTILL AN AI MODEL: PRICES, TRAINING COSTS AND THE MARKET SHOCKS
@@ -889,8 +901,8 @@ SOURCES CITED BY THIS SECTION (48)
 
 Page:    https://global-distillation.com/financial
 Data:    https://global-distillation.com/data/financial.json
-Updated: 2026-09-03
-Content: 8 key figures, 8 tables, 7 charts, 30 dated events, 16 glossary terms, 63 sources
+Updated: 2026-12-22
+Content: 8 key figures, 8 tables, 7 charts, 33 dated events, 16 glossary terms, 67 sources
 
 SUMMARY
 --------
@@ -1640,7 +1652,7 @@ MARKET CONTEXT
   https://www.marketsandmarkets.com/Market-Reports/small-language-model-market-4008452.html
 
 
-TIMELINE OF THIS PERSPECTIVE (30 EVENTS)
+TIMELINE OF THIS PERSPECTIVE (33 EVENTS)
 ----------------------------------------
 
 2024-10-01 | product | OpenAI ships Model Distillation in the API
@@ -1673,9 +1685,12 @@ TIMELINE OF THIS PERSPECTIVE (30 EVENTS)
 2026-08-06 | market | DeepSeek warns of a significant API price increase
 2026-08-16 | market | DeepSeek raises V4 prices by up to 1,100% and introduces peak/off-peak rates
 2026-09-02 | market | Nvidia market capitalisation stands at ~$5.43T
+2026-09-28 | market | Nvidia's Jensen Huang calls distillation 'competition', not theft
+2026-10-26 | market | Anthropic files to go public and lists distillation as a risk factor
+2026-12-20 | market | Financial Times: Z.ai and MiniMax shares are about 80% below their peaks
 
 
-SOURCES CITED BY THIS SECTION (63)
+SOURCES CITED BY THIS SECTION (67)
 ----------------------------------
 
 [1] OpenAI API Pricing — OpenAI, 2026-09-03 (pricing)
@@ -1804,6 +1819,14 @@ SOURCES CITED BY THIS SECTION (63)
     https://openrouter.ai/state-of-ai
 [63] Small Language Model Market Report 2026 — Research and Markets, 2026 (news)
     https://www.researchandmarkets.com/reports/6076406/small-language-model-market-report
+[64] Jensen Huang says AI distillation is 'competition' — CNBC, 2026-09-28 (news)
+    https://www.cnbc.com/2026/09/28/nvidias-jensen-huang-ai-distillation-china.html
+[65] Anthropic's S-1: Risks to Humanity and Other Warnings — Morningstar, 2026-11-12 (news)
+    https://www.morningstar.com/stocks/anthropics-s-1-risks-humanity-other-warnings
+[66] Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs — Financial Times, as indexed by Techmeme, 2026-12-20 (news)
+    https://www.techmeme.com/261221/p12
+[67] Anthropic's IPO: What Its S-1 Reveals About The AI Boom — Forbes, 2026-10-26 (news)
+    https://www.forbes.com/sites/ronschmelzer/2026/10/26/anthropic-ipo-ai-boom-valuation-risks/
 
 ================================================================================================
 5. POLITICAL PERSPECTIVE — IS AI DISTILLATION LEGAL? POLICY, EXPORT CONTROLS AND THE GEOPOLITICAL FIGHT
@@ -1811,8 +1834,8 @@ SOURCES CITED BY THIS SECTION (63)
 
 Page:    https://global-distillation.com/political
 Data:    https://global-distillation.com/data/political.json
-Updated: 2026-09-04
-Content: 8 key figures, 6 tables, 5 charts, 47 dated events, 16 glossary terms, 100 sources
+Updated: 2026-12-22
+Content: 8 key figures, 6 tables, 5 charts, 57 dated events, 16 glossary terms, 113 sources
 
 SUMMARY
 --------
@@ -1837,17 +1860,19 @@ terms of service is a shaky foundation.
 KEY FIGURES
 -----------
 
-- Claude exchanges in largest disclosed campaign: 28,800,000 exchanges (vs 16M disclosed in Feb 2026)
-    Anthropic's June 10, 2026 letter to Senate Banking alleges Alibaba/Qwen-affiliated
-    operators ran 28.8M+ exchanges between Apr 22 and Jun 5, 2026
-    Source: https://d1e00ek4ebabms.cloudfront.net/production/uploaded-files/Anthropic%20letter%20Alibaba%E3%83%BBJun%2010%202026%20-ba307cab-ccb4-43f1-88c0-515f29694678.pdf
+- Claude exchanges in largest disclosed campaign: 151,000,000 exchanges (vs 28.8M disclosed in June 2026)
+    Anthropic's 10 September 2026 threat report attributes more than 151M exchanges to an
+    Alibaba campaign between May and July 2026, peaking near 3M a day across more than 3,500
+    accounts. Anthropic's own attribution, not independently verified.
+    Source: https://www.anthropic.com/threat-intelligence-report-september-2026
 - Fraudulent accounts alleged (Alibaba campaign): 25,000 accounts (24,000 in the Feb 2026 DeepSeek/Moonshot/MiniMax disclosure)
     Anthropic's June 10, 2026 letter to the Senate Banking Committee alleges almost 25,000
     fraudulent accounts violating its terms of service and regional access restrictions
     Source: https://d1e00ek4ebabms.cloudfront.net/production/uploaded-files/Anthropic%20letter%20Alibaba%E3%83%BBJun%2010%202026%20-ba307cab-ccb4-43f1-88c0-515f29694678.pdf
 - House Foreign Affairs vote on H.R. 8283: 43 yeas (43-0) (unanimous)
-    Deterring American AI Model Theft Act of 2026 ordered reported April 22, 2026; not yet
-    passed the full House as of Sept 2026
+    Deterring American AI Model Theft Act of 2026 ordered reported April 22, 2026. It has
+    not passed as a standalone bill; its Senate counterpart, the BLADE Act, was carried in
+    S. 6088, which the Senate passed on 20 December and the House on 21 December 2026.
     Source: https://www.congress.gov/119/meeting/house/119191/documents/HMKP-119-FA00-20260422-SD002.pdf
 - US states restricting DeepSeek on state devices: 14 states (0 before Jan 31, 2025)
     Texas, New York, Virginia, Iowa, South Dakota, North Carolina, Nebraska, Tennessee,
@@ -1997,6 +2022,17 @@ KEY FINDINGS
    of expression.
    Sources: https://www.chinatalk.media/p/how-to-buy-cheap-claude-tokens-in  https://www.deeplearning.ai/the-batch/inside-the-gray-market-for-llm-access  https://www.govinfo.gov/content/pkg/BILLS-119hr8283ih/pdf/BILLS-119hr8283ih.pdf
 
+11. Congress passed distillation provisions in December 2026, but they are not yet law
+   After the FY2027 defence bill failed in the House three times in a week, its
+   export-control titles were split out as the Export Controls Modernization Act (S. 6088).
+   The Senate passed it by unanimous consent on 20 December and the House 331 to 0 on 21
+   December. The package includes the BLADE Act, the Senate's distillation bill. The version
+   negotiated for the defence bill is narrower than either original bill: it requires
+   industrial scale, makes sanctions discretionary rather than mandatory, and excludes
+   terms-of-service breaches alone and research or benchmarking. The White House had not
+   said whether the President would sign, and the bill was unsigned on 22 December 2026.
+   Sources: https://clerk.house.gov/evs/2026/roll366.xml  https://timewell.jp/en/columns/ndaa-fy2027-ecra-penalties-ai-distillation  https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/  https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
+
 
 TABLES
 --------
@@ -2027,23 +2063,27 @@ Gulf states (UAE, Saudi Arabia) | Bilateral compute and security agreements | Ne
   https://statetechmagazine.com/article/2025/04/these-states-have-banned-deepseek
   https://www.congress.gov/119/meeting/house/119191/documents/HMKP-119-FA00-20260422-SD002.pdf
 
-TABLE: US federal bills touching distillation, Chinese AI and chip flows (119th Congress)  [id: us-bills-tracker, 8 rows]
-  Every bill tracked here is from the 119th Congress (2025-2026). Status as of September
+TABLE: US federal bills touching distillation, Chinese AI and chip flows (119th Congress)  [id: us-bills-tracker, 10 rows]
+  Every bill tracked here is from the 119th Congress (2025-2026). Status as of 22 December
   2026.
 
 Bill | Number | Lead sponsor | Introduced | Furthest stage | Distillation relevance | Source URL
 ---- | ------ | ------------ | ---------- | -------------- | ---------------------- | ----------
-Deterring American AI Model Theft Act of 2026 | H.R. 8283 | Rep. Huizenga (R-MI) | 2026-04-15 | Reported by House Foreign Affairs 43-0 | Direct: defines 'model extraction attack', creates public attackers list, authorises IEEPA sanctions and Entity Listing | https://www.congress.gov/bill/119th-congress/house-bill/8283/text
+Export Controls Modernization Act | S. 6088 | Sen. Cotton (R-AR) | 2026-12 | Passed Senate by unanimous consent 2026-12-20; passed House 331-0 2026-12-21; awaiting signature | Direct: carries the BLADE Act distillation provisions alongside the AI Overwatch, Chip Security and MATCH Acts | https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
+Deterring American AI Model Theft Act of 2026 | H.R. 8283 | Rep. Huizenga (R-MI) | 2026-04-15 | Reported by House Foreign Affairs 43-0; not passed standalone | Direct: defines 'model extraction attack', creates public attackers list, authorises IEEPA sanctions and Entity Listing | https://www.congress.gov/bill/119th-congress/house-bill/8283/text
+Blocking Large-scale Adversarial Distillation Efforts (BLADE) Act | S. 5252 | Sen. Hagerty (R-TN) | 2026-08-05 | Referred to Banking; provisions carried in S. 6088 | Direct: Commerce assessment of model extraction attacks, Entity List additions and sanctions; the Senate counterpart to H.R. 8283 | https://www.congress.gov/bill/119th-congress/senate-bill/5252/text
 Decoupling America's AI Capabilities from China Act | S. 321 | Sen. Hawley (R-MO) | 2025-01-29 | Referred to Judiciary | Indirect: would bar import/export of AI tech and IP to/from China; penalties up to 20 years | https://www.congress.gov/bill/119th-congress/senate-bill/321
 No DeepSeek on Government Devices Act | H.R. 1121 | Rep. Gottheimer (D-NJ) | 2025-02-07 | Referred to committee | Indirect: federal device ban aimed at the model most associated with distillation claims | https://www.congress.gov/bill/119th-congress/house-bill/1121/all-info
 No Adversarial AI Act | S. 2177 / H.R. 4142 | Sen. Scott (R-FL) [S. 2177]; Rep. Moolenaar (R-MI) [H.R. 4142] | 2025-06-25 | Referred to committee | Indirect: FASC list of foreign-adversary AI; bans agency use with narrow research carve-outs | https://www.congress.gov/bill/119th-congress/senate-bill/2177/text
-Chip Security Act (Senate) | S. 1705 | Sen. Cotton (R-AR) | 2025-05-08 | Referred to Banking | Upstream: location verification on exported AI chips limits compute available for distillation training | https://www.congress.gov/bill/119th-congress/senate-bill/1705
-Chip Security Act (House) | H.R. 3447 | Rep. Huizenga (R-MI) | 2025-05-15 | Reported by House Foreign Affairs 42-0 (2026-03-26) | Upstream: same location-verification mandate; not enacted | https://www.congress.gov/bill/119th-congress/house-bill/3447
+Chip Security Act (Senate) | S. 1705 | Sen. Cotton (R-AR) | 2025-05-08 | Referred to Banking; text carried in S. 6088, passed by both chambers 2026-12-20/21 | Upstream: location verification on exported AI chips limits compute available for distillation training | https://www.congress.gov/bill/119th-congress/senate-bill/1705
+Chip Security Act (House) | H.R. 3447 | Rep. Huizenga (R-MI) | 2025-05-15 | Reported by House Foreign Affairs 42-0 (2026-03-26); text carried in S. 6088, passed by both chambers 2026-12-20/21 | Upstream: same location-verification mandate; not enacted | https://www.congress.gov/bill/119th-congress/house-bill/3447
 GAIN AI Act of 2025 | S. 3150 (also H.R. 5885) | Sen. Banks (R-IN) | 2025-11-06 | Passed Senate as NDAA amendment; dropped from final FY26 NDAA | Upstream: would require US customers be prioritised before advanced chip sales abroad | https://www.congress.gov/bill/119th-congress/senate-bill/3150
 AI Security and Innovation Act | H.R. 9363 | Rep. Obernolte (R-CA) | 2026-06-18 | Reported by House Science, Space and Technology 29-0 (2026-06-25) | Peripheral: establishes an AI evaluation/security center under the National AI Initiative Act; no distillation provisions | https://science.house.gov/2026/6/h-r-9363-ai-security-and-innovation-act
 
   Notes: GAIN AI Act status confirmed by reporting that the final FY2026 NDAA, signed
-  2025-12-18, excluded it.
+  2025-12-18, excluded it. S. 6088 had not been signed as of 22 December 2026. Its sponsor
+  and the 331-0 House vote are from press and committee accounts of the floor action; the
+  bill text was not yet on Congress.gov when this table was revised.
   Sources: https://www.congress.gov/bill/119th-congress/house-bill/8283/text
   https://www.nextgov.com/policy/2025/12/bill-prioritizing-american-customers-ai-chips-not-expected-make-it-final-ndaa-sources-say/409920/
   https://www.congress.gov/bill/119th-congress/house-bill/3447
@@ -2170,11 +2210,12 @@ CHART: Distillation-adjacent policy and enforcement actions per quarter, 2022-20
   2025 Q4 | 2
   2026 Q1 | 5
   2026 Q2 | 11
-  2026 Q3 | 6
+  2026 Q3 | 10
+  2026 Q4 | 6
   Notes: Counts are computed strictly from the entries in this dashboard's own timeline[] —
   one point per event, no other inclusion rule — so every bar can be reproduced by filtering
   the timeline by quarter. Not an exhaustive census of AI policy activity. Quarters with
-  zero catalogued events are omitted. 2026 Q3 runs only to September 4, 2026.
+  zero catalogued events are omitted. 2026 Q4 runs to December 22, 2026.
   Sources:
   https://www.justsecurity.org/137498/diagnosis-deterrence-us-response-distillation/
   https://www.congress.gov/bill/119th-congress/house-bill/8283/text
@@ -2234,17 +2275,28 @@ CHART: Exchanges with Claude attributed to each accused lab, as disclosed by Ant
   MiniMax | 13000000
   Accused lab | June 10, 2026 letter to Senate Banking (exchanges)
   Alibaba / Qwen-affiliated operators | 28800000
+  Accused lab | September 10, 2026 threat report (exchanges)
+  DeepSeek | 12100000
+  Moonshot AI | 23000000
+  Alibaba / Qwen-affiliated operators | 151000000
+  Zhipu AI (Z.ai) | 3400000
   Notes: Figures are Anthropic's own attributions and have not been independently verified
   or adjudicated. The February set totals over 16 million exchanges across approximately
   24,000 fraudulent accounts; the Alibaba campaign is dated April 22 to June 5, 2026 and
   used nearly 25,000 accounts. Alibaba denies using proprietary model outputs to train its
-  models.
+  models. The September 2026 set covers May to July 2026 for Alibaba and Moonshot, 14 days
+  in July for DeepSeek, and a shorter window for Zhipu; each figure is a lower bound stated
+  by Anthropic as "more than".
   Sources: https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks
   https://d1e00ek4ebabms.cloudfront.net/production/uploaded-files/Anthropic%20letter%20Alibaba%E3%83%BBJun%2010%202026%20-ba307cab-ccb4-43f1-88c0-515f29694678.pdf
   https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html
+  https://www.anthropic.com/threat-intelligence-report-september-2026
+  https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/
 
 CHART: How far each US bill has actually travelled  [id: bill-progress, type: bar, unit: stage]
-  Bill | Furthest stage reached as of 2026-09-04 (stage)
+  Bill | Furthest stage reached as of 2026-12-22 (stage)
+  S. 6088 Export Controls Modernization | 3
+  S. 5252 BLADE | 1
   H.R. 8283 Model Theft | 2
   H.R. 3447 Chip Security | 2
   S. 1705 Chip Security | 1
@@ -2255,10 +2307,14 @@ CHART: How far each US bill has actually travelled  [id: bill-progress, type: ba
   H.R. 1121 No DeepSeek on Gov Devices | 1
   Notes: S. 3150 scores 3 because the GAIN AI Act passed the Senate as an amendment to the
   FY2026 NDAA on October 9, 2025 — but it was stripped in conference and the enacted NDAA
-  excludes it, so no bill in this set has reached stage 4.
+  excludes it, so no bill in this set has reached stage 4. S. 6088 scores 3 although it has
+  passed both chambers, because it had not been signed as of 22 December 2026. S. 5252
+  scores 1 as a standalone bill; its provisions travelled inside S. 6088.
   Sources: https://www.congress.gov/bill/119th-congress/house-bill/8283/text
   https://www.congress.gov/bill/119th-congress/house-bill/3447
   https://www.nextgov.com/policy/2025/12/bill-prioritizing-american-customers-ai-chips-not-expected-make-it-final-ndaa-sources-say/409920/
+  https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/
+  https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
 
 CHART: Cumulative restrictions on DeepSeek among the jurisdictions this dashboard tracks, first quarter after R1  [id: deepseek-restrictions-cumulative, type: line, unit: jurisdictions]
   Month | Cumulative jurisdictions listed in this dashboard (states, national governments, agencies) (jurisdictions)
@@ -2280,8 +2336,32 @@ CHART: Cumulative restrictions on DeepSeek among the jurisdictions this dashboar
 DETAIL RECORDS
 --------------
 
-POLICY INSTRUMENTS (25)
+POLICY INSTRUMENTS (27)
 
+- United States — Export Controls Modernization Act (S. 6088), including the BLADE Act [Passed Senate by unanimous consent 2026-12-20 and House 331-0 2026-12-21; awaiting signature as of 2026-12-22, 2026-12-20]
+    What it says: A package lifted from the failed FY2027 defence bill. It combines the AI
+    Overwatch Act, the Chip Security Act, the MATCH Act and an export-control penalty
+    increase with the BLADE Act on distillation. In the form negotiated for the defence
+    bill, the BLADE provisions require a presidential assessment of model extraction attacks
+    within 90 days, a public AI Model Extraction Attackers List kept by Commerce, an Entity
+    List decision within 210 days and discretionary IEEPA sanctions on fraudulent account
+    network providers.
+    Distillation relevance: The first distillation legislation to pass either chamber of
+    Congress. The negotiated text requires industrial scale, excludes terms-of-service
+    violations alone and excludes research and benchmarking, which narrows it to organised
+    extraction rather than ordinary distillation.
+    Source: https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/
+- United States — Joint Cybersecurity Advisory AA26-251A (NSA, CISA, FBI) [Published, 2026-09-08]
+    What it says: Names DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.ai as running
+    industrial-scale distillation campaigns against US frontier models since at least late
+    2024, routed through fraudulent accounts, proxy services and third-party aggregators,
+    and says the Chinese government is likely aware of them.
+    Distillation relevance: Moves the allegation from company blog posts and a White House
+    memorandum into a formal intelligence-community advisory, and gives AI providers a
+    government-endorsed list of mitigations: identity verification, behavioural and
+    infrastructure-level detection, altered responses to suspected distillers and
+    intelligence sharing.
+    Source: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a
 - United States — OSTP Memorandum NSTM-4, Adversarial Distillation of American AI Models [In force, 2026-04-23]
     What it says: Memorandum issued by OSTP under Director Michael Kratsios, finding that
     foreign entities principally based in China are running deliberate, industrial-scale
@@ -2301,7 +2381,7 @@ POLICY INSTRUMENTS (25)
     including against malicious distillation attacks, and to partner with private-sector AI
     companies through threat-intelligence sharing and joint red-teaming.
     Source: https://www.whitehouse.gov/presidential-actions/2026/06/national-security-presidential-memorandum-nspm-11/
-- United States — H.R. 8283, Deterring American AI Model Theft Act of 2026 [Reported by House Foreign Affairs 43-0; not enacted, 2026-04-15]
+- United States — H.R. 8283, Deterring American AI Model Theft Act of 2026 [Reported by House Foreign Affairs 43-0; not passed as a standalone bill, 2026-04-15]
     What it says: Defines 'model extraction attack', 'closed-source AI model', 'entity of
     concern', 'country of concern' (PRC including Hong Kong and Macau, Russia, and
     designated Country Group D:5 states) and 'fraudulent account network provider'. Requires
@@ -2344,7 +2424,7 @@ POLICY INSTRUMENTS (25)
     the binding limit on distillation's usefulness. Reported volume allowances were
     contested in press accounts.
     Source: https://www.cnbc.com/2026/01/14/trump-nvidia-h200-china-ai-chips.html
-- United States — Chip Security Act (H.R. 3447 / S. 1705) [H.R. 3447 reported 42-0 on 2026-03-26; not enacted, 2025-05-08]
+- United States — Chip Security Act (H.R. 3447 / S. 1705) [Carried in S. 6088, passed by both chambers 2026-12-20/21; awaiting signature, 2025-05-08]
     What it says: Would require Commerce, within 180 days, to mandate chip security
     mechanisms implementing location verification on covered integrated circuits before
     export, reexport or in-country transfer, with reporting when a chip is detected outside
@@ -2493,7 +2573,7 @@ POLICY INSTRUMENTS (25)
     competing labs is lawful.
     Source: https://www.techbrew.com/stories/openai-anthropic-google-distillation-collab
 
-PUBLIC ACCUSATIONS AND DISPUTES (14)
+PUBLIC ACCUSATIONS AND DISPUTES (18)
 
 - 2025-01-28 — David Sacks, White House AI and crypto czar vs DeepSeek
     Claim: DeepSeek distilled knowledge out of OpenAI models to build its own systems
@@ -2614,9 +2694,39 @@ PUBLIC ACCUSATIONS AND DISPUTES (14)
     Outcome: Nvidia called the claim farfetched; the V4 preview released April 24, 2026 was
     notable for being optimised for Huawei Ascend silicon
     Source: https://www.technologyreview.com/2026/04/24/1136422/why-deepseeks-v4-matters/
+- 2026-09-10 — Anthropic vs Alibaba, Moonshot AI, DeepSeek, Zhipu AI and three other China-based labs
+    Claim: Seven labs ran distillation campaigns against Claude; Alibaba alone accounts for
+    more than 151 million exchanges between May and July 2026
+    Evidence: Anthropic's September 2026 threat intelligence report: account clustering, a
+    shared fixed prompt used to extract chain of thought, and relayed customer requests
+    Outcome: Accounts banned. Beijing had called the related US advisory groundless the day
+    before; no litigation filed
+    Source: https://www.anthropic.com/threat-intelligence-report-september-2026
+- 2026-09-30 — OpenAI vs Individuals associated with Moonshot AI
+    Claim: A July 2026 campaign tried to extract protected model reasoning, peaking at about
+    16,000 requests from more than 4,000 users on 24 and 25 July
+    Evidence: OpenAI's own telemetry; it counts attempts rather than successes and says it
+    is unclear whether one actor ran the whole campaign
+    Outcome: Accounts banned or restricted and the reasoning-replay pathway closed by 28
+    July 2026
+    Source: https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/
+- 2026-10-28 — The Information (unnamed sources) vs DeepSeek and Moonshot AI
+    Claim: DeepSeek V4.1-Flash and Kimi K3.1 Pro were trained heavily on outputs from
+    OpenAI's GPT-6 Astra
+    Evidence: People with direct knowledge, as reported; no logs, account details or volumes
+    published
+    Outcome: Unconfirmed by OpenAI, DeepSeek or Moonshot
+    Source: https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/
+- 2026-12-02 — The Information (unnamed sources) vs Unnamed Chinese AI developers
+    Claim: Distillation efforts moved to Google's Gemini 4 Carbon and Neon after Anthropic
+    and OpenAI tightened defences
+    Evidence: People with direct knowledge, as reported; the developers are not named
+    Outcome: Google DeepMind reported to be banning suspicious accounts; gains described as
+    limited
+    Source: https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack
 
 
-TIMELINE OF THIS PERSPECTIVE (47 EVENTS)
+TIMELINE OF THIS PERSPECTIVE (57 EVENTS)
 ----------------------------------------
 
 2022-10-07 | policy | BIS imposes advanced computing export controls on China
@@ -2666,9 +2776,19 @@ TIMELINE OF THIS PERSPECTIVE (47 EVENTS)
 2026-07-24 | policy | Open-weights letter launches with ~25 signatories, later exceeding 270
 2026-07-27 | policy | China's Ministry of Commerce counter-accuses American AI firms of distilling Chinese models
 2026-08-02 | policy | EU AI Act enforcement powers go live
+2026-09-08 | policy | NSA, CISA and FBI issue a joint advisory naming six China-based labs
+2026-09-10 | legal | Anthropic's threat report attributes 151 million exchanges to an Alibaba campaign
+2026-09-24 | policy | Trump and Xi agree an AI dialogue and an incident channel; distillation is left out
+2026-09-30 | legal | OpenAI attributes a reasoning-extraction campaign to individuals associated with Moonshot
+2026-10-28 | legal | The Information: DeepSeek and Moonshot relied on GPT-6 Astra outputs for their latest models
+2026-11 | legal | Berkeley Technology Law Journal: no existing doctrine cleanly reaches API-output distillation
+2026-12-02 | legal | The Information: Chinese developers shift distillation efforts to Google's Gemini 4
+2026-12-16 | policy | House fails to pass the FY2027 NDAA that carried the BLADE distillation provisions
+2026-12-20 | policy | Senate passes an export-control package that includes the BLADE Act
+2026-12-21 | policy | House passes the export-control package 331 to 0, sending it to the President
 
 
-SOURCES CITED BY THIS SECTION (100)
+SOURCES CITED BY THIS SECTION (113)
 -----------------------------------
 
 [1] Detecting and preventing distillation attacks — Anthropic, 2026-02-23 (blog)
@@ -2871,6 +2991,32 @@ SOURCES CITED BY THIS SECTION (100)
     https://www.anthropic.com/legal/commercial-terms
 [100] Anthropic Usage Policy — Anthropic, 2025 (docs)
     https://www.anthropic.com/legal/usage-policy
+[101] Advisory AA26-251A: China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies — CISA, NSA and FBI, 2026-09-08 (docs)
+    https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a
+[102] Detecting and countering misuse of AI: September 2026 — Anthropic, 2026-09-10 (blog)
+    https://www.anthropic.com/threat-intelligence-report-september-2026
+[103] The Limits of Trump and Xi's Photo-Op Summit — Council on Foreign Relations, 2026-09-27 (news)
+    https://www.cfr.org/articles/the-limits-of-trump-and-xis-photo-op-summit
+[104] Disrupting a coordinated model-distillation campaign — OpenAI, 2026-09-30 (blog)
+    https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/
+[105] DeepSeek, Moonshot used OpenAI's GPT-6 Astra to train latest models, The Information reports — Reuters, 2026-10-29 (news)
+    https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/
+[106] Learning or Extraction? The Legal Gray Zone of AI Model Distillation — Berkeley Technology Law Journal, 2026-11 (news)
+    https://btlj.org/2026/11/learning-or-extraction-the-legal-gray-zone-of-ai-model-distillation/
+[107] Google's Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down — The Information, 2026-12-02 (news)
+    https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack
+[108] Roll Call 366: H.R. 11244, National Defense Authorization Act for Fiscal Year 2027, motion to suspend the rules and pass — Clerk of the U.S. House of Representatives, 2026-12-16 (law)
+    https://clerk.house.gov/evs/2026/roll366.xml
+[109] AI chip export controls pass US Senate in measure aimed at China — Bloomberg via The Spokesman-Review, 2026-12-20 (news)
+    https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/
+[110] House unanimously passes chip export control package after Senate does the same — ABC News, 2026-12-21 (news)
+    https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
+[111] Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek — TechCrunch, 2026-09-10 (news)
+    https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/
+[112] NDAA Deal Would Raise ECRA Civil Penalty Cap and Target AI Distillation — TIMEWELL, 2026-12-12 (news)
+    https://timewell.jp/en/columns/ndaa-fy2027-ecra-penalties-ai-distillation
+[113] S. 5252, BLADE Act (119th Congress) — Congress.gov, 2026-08-05 (law)
+    https://www.congress.gov/bill/119th-congress/senate-bill/5252/text
 
 ================================================================================================
 6. COMPANY PERSPECTIVE — WHICH AI LABS USE DISTILLATION, WHICH SELL IT, AND WHICH BAN IT
@@ -2878,8 +3024,8 @@ SOURCES CITED BY THIS SECTION (100)
 
 Page:    https://global-distillation.com/company
 Data:    https://global-distillation.com/data/company.json
-Updated: 2026-09-03
-Content: 8 key figures, 7 tables, 7 charts, 40 dated events, 14 glossary terms, 75 sources
+Updated: 2026-12-22
+Content: 8 key figures, 7 tables, 7 charts, 47 dated events, 14 glossary terms, 84 sources
 
 SUMMARY
 --------
@@ -2909,10 +3055,11 @@ KEY FIGURES
 - Fraudulent accounts in Anthropic's Feb 2026 report: 24,000 accounts (16M+ exchanges)
     DeepSeek, Moonshot AI and MiniMax combined; MiniMax alone drove 13M+ exchanges
     Source: https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks
-- Largest single distillation attack reported (Alibaba/Qwen on Claude): 28,800,000 interactions (25,000 accounts in ~6 weeks)
-    Per White House OSTP director Kratsios and Anthropic's June 2026 letter to the Senate;
-    Alibaba banned Claude Code internally two weeks later
-    Source: https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/
+- Largest single distillation attack reported (Alibaba/Qwen on Claude): 151,000,000 interactions (vs 28.8M disclosed in June 2026)
+    Anthropic's 10 September 2026 threat report: more than 151M exchanges between May and
+    July 2026, peaking near 3M a day across more than 3,500 accounts. Supersedes the 28.8M
+    campaign in its June 2026 Senate letter.
+    Source: https://www.anthropic.com/threat-intelligence-report-september-2026
 - Companies profiled that publicly document a distilled model: 11 of 18 (7 undisclosed)
     Derived from the company-matrix table in this file: OpenAI, Anthropic, Amazon, xAI,
     Moonshot AI, MiniMax and Cohere do not publicly document a distilled model. Separately,
@@ -3028,6 +3175,17 @@ KEY FINDINGS
    spinning up accounts at scale. Meanwhile Qwen and Zhipu were conspicuously absent from
    Anthropic's February list, before Alibaba was named in June.
    Sources: https://www.latent.space/p/ainews-anthropic-accuses-deepseek  https://www.cnbc.com/2026/09/03/anthropic-distillation-battle-turns-to-dark-web-china-concerns-swell.html  https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rRmql_jJcxb4/v0
+
+9. By late 2026 the two most-targeted labs publish measured defences, and extraction moves on
+   Anthropic (12 October) reports that preserved thinking and a two-stage classifier cut the
+   reasoning distillers could extract by 10 to 100 times, at the cost of turning away paying
+   traffic. OpenAI (20 November) reports that attempts to recover protected reasoning fell
+   from 54.0% on GPT-6 Astra to 0.2% on GPT-6.2 Astra in its own tests. Both figures are
+   vendor-reported and untested by outsiders. On 2 December The Information reported that
+   Chinese developers had shifted to Google's Gemini 4, and Anthropic's S-1 lists
+   distillation as an investor risk, including the risk that countermeasures reduce
+   usability.
+   Sources: https://www.anthropic.com/news/distillation-defenses  https://openai.com/index/combatting-adversarial-distillation/  https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack  https://www.morningstar.com/stocks/anthropics-s-1-risks-humanity-other-warnings
 
 
 TABLES
@@ -3161,7 +3319,7 @@ DistillKit | Arcee AI | 2024-08-01 | Any (online or offline logits) | Any (cross
   https://www.infoworld.com/article/3544913/openai-updates-api-with-model-distillation-prompt-caching-abilities.html
   https://aws.amazon.com/blogs/aws/build-faster-more-cost-efficient-highly-accurate-models-with-amazon-bedrock-model-distillation-preview/
 
-TABLE: Public distillation accusations between companies  [id: disputes, 11 rows]
+TABLE: Public distillation accusations between companies  [id: disputes, 16 rows]
   Who accused whom, the evidence disclosed, and the outcome so far.
 
 Date | Accuser | Accused | Exchanges / queries claimed | Accounts claimed | Claim | Outcome | Source URL
@@ -3177,6 +3335,11 @@ Date | Accuser | Accused | Exchanges / queries claimed | Accounts claimed | Clai
 2026-04-30 | OpenAI litigation / sworn testimony (Musk v. OpenAI) | xAI | n/a | n/a | Musk conceded under cross-examination that xAI had 'partly' used OpenAI's technology: 'Generally A.I. companies distill other A.I. companies.' | On-the-record admission by a company whose own terms prohibit distilling; litigation ongoing | https://www.forbesafrica.com/current-affairs/2026/05/01/musk-admits-distilling-openai-data-for-his-xai-heres-why-thats-controversial
 2026-06-10 | Anthropic (letter to US Senate Banking Committee: Chair Tim Scott, Ranking Member Elizabeth Warren) | Alibaba (Qwen) | 28800000 | 25000 | 'the largest known distillation attack' on Anthropic; ~6 weeks (22 April - 5 June) | Reported by CNBC 2026-06-24; Alibaba banned Claude Code for staff from 2026-07-10 | https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html
 2026-07-22 | White House OSTP (Kratsios) | Moonshot AI | n/a | n/a | Distilled Anthropic's Fable model to build Kimi K3 ('first open 2.8 trillion parameter model') using an internal platform and GB300 servers | Moonshot did not respond | https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/
+2026-09-10 | Anthropic (September 2026 threat intelligence report) | Alibaba (Qwen) | 151000000 | 3500 | 'the largest distillation attack we have ever measured'; May to July 2026, peaking near 3 million exchanges a day | Accounts banned; traffic shifted to a second pool of accounts after the first was blocked | https://www.anthropic.com/threat-intelligence-report-september-2026
+2026-09-10 | Anthropic (September 2026 threat intelligence report) | Moonshot AI | 23000000 | 5380 | Kimi customer requests silently relayed to Claude and the exchanges kept; the account figure is the relay network over a 10-day window | Accounts banned | https://www.anthropic.com/threat-intelligence-report-september-2026
+2026-09-10 | Anthropic (September 2026 threat intelligence report) | DeepSeek | 12100000 | n/a | More than 12.1 million exchanges over 14 days in July 2026 | Accounts banned; DeepSeek gave no detailed public response | https://www.anthropic.com/threat-intelligence-report-september-2026
+2026-09-10 | Anthropic (September 2026 threat intelligence report) | Zhipu AI (Z.ai) | 3400000 | n/a | Targeted cyber reasoning; Anthropic later tied the activity to GLM-5.3 development | Accounts banned | https://www.anthropic.com/threat-intelligence-report-september-2026
+2026-09-30 | OpenAI | Individuals associated with Moonshot AI | 16000 | 4000 | Reasoning-extraction requests on 24 and 25 July 2026; the figures are requests and users, and count attempts rather than successes | Fully disrupted by 28 July 2026 | https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/
 
   Notes: Exchange counts are the accusers' figures and have not been independently verified.
   The Google figure is a count of structured prompts reported by Google Threat Intelligence
@@ -3350,11 +3513,17 @@ CHART: Exchanges attributed to each accused lab in Anthropic's reports  [id: att
   Moonshot AI (Feb 2026) | 3.4
   MiniMax (Feb 2026) | 13
   Alibaba / Qwen (Jun 2026) | 28.8
+  DeepSeek (Sep 2026) | 12.1
+  Moonshot AI (Sep 2026) | 23
+  Zhipu AI (Sep 2026) | 3.4
+  Alibaba / Qwen (Sep 2026) | 151
   Notes: Feb 2026 figures from Anthropic's 'Detecting and preventing distillation attacks';
   Alibaba figure from Anthropic's June 2026 Senate letter as reported by CNBC and CyberScoop
-  (25,000 accounts over ~6 weeks).
+  (25,000 accounts over ~6 weeks). Sep 2026 figures from Anthropic's 'Detecting and
+  countering misuse of AI: September 2026'; each is stated as 'more than'.
   Sources: https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks
   https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/
+  https://www.anthropic.com/threat-intelligence-report-september-2026
 
 CHART: Qwen3-8B: on-policy distillation vs reinforcement learning (Qwen3 report Table 21)  [id: qwen3-distill-vs-rl, type: bar, unit: %]
   Benchmark | Off-policy distillation only (%)
@@ -3664,7 +3833,7 @@ COMPANY PROFILES (18)
     Source: https://arxiv.org/abs/2504.00698
 
 
-TIMELINE OF THIS PERSPECTIVE (40 EVENTS)
+TIMELINE OF THIS PERSPECTIVE (47 EVENTS)
 ----------------------------------------
 
 2024-05-14 | product | Google says Gemini 1.5 Flash was distilled from 1.5 Pro
@@ -3706,10 +3875,17 @@ TIMELINE OF THIS PERSPECTIVE (40 EVENTS)
 2026-07-22 | policy | White House accuses Moonshot of distilling Anthropic's Fable into Kimi K3
 2026-07-23 | product | Google Cloud documents Gemini 3.1 Pro -> 2.5 Flash distillation service (pre-GA)
 2026-09-03 | market | Anthropic: distillation fight moves to the dark web
+2026-09-10 | legal | Anthropic's threat report attributes 151 million exchanges to an Alibaba campaign
+2026-09-30 | legal | OpenAI attributes a reasoning-extraction campaign to individuals associated with Moonshot
+2026-10-12 | product | Anthropic says new defences cut extractable reasoning by 10 to 100 times
 2026-10-15 | product | Azure OpenAI stored completions (distillation input) scheduled to retire
+2026-10-26 | market | Anthropic files to go public and lists distillation as a risk factor
+2026-10-28 | legal | The Information: DeepSeek and Moonshot relied on GPT-6 Astra outputs for their latest models
+2026-11-20 | product | OpenAI reports reasoning-extraction success falling from 54.0% to 0.2%
+2026-12-02 | legal | The Information: Chinese developers shift distillation efforts to Google's Gemini 4
 
 
-SOURCES CITED BY THIS SECTION (75)
+SOURCES CITED BY THIS SECTION (84)
 ----------------------------------
 
 [1] Model Distillation in the API — OpenAI, 2024-10-01 (blog)
@@ -3862,6 +4038,24 @@ SOURCES CITED BY THIS SECTION (75)
     https://cohere.com/terms-of-use
 [75] C4AI Command R7B model card — Cohere Labs / Hugging Face, 2024-12 (docs)
     https://huggingface.co/CohereLabs/c4ai-command-r7b-12-2024
+[76] Detecting and countering misuse of AI: September 2026 — Anthropic, 2026-09-10 (blog)
+    https://www.anthropic.com/threat-intelligence-report-september-2026
+[77] Disrupting a coordinated model-distillation campaign — OpenAI, 2026-09-30 (blog)
+    https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/
+[78] Strengthening our defenses against distillation attacks — Anthropic, 2026-10-12 (blog)
+    https://www.anthropic.com/news/distillation-defenses
+[79] Anthropic's S-1: Risks to Humanity and Other Warnings — Morningstar, 2026-11-12 (news)
+    https://www.morningstar.com/stocks/anthropics-s-1-risks-humanity-other-warnings
+[80] DeepSeek, Moonshot used OpenAI's GPT-6 Astra to train latest models, The Information reports — Reuters, 2026-10-29 (news)
+    https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/
+[81] Combatting adversarial distillation — OpenAI, 2026-11-20 (blog)
+    https://openai.com/index/combatting-adversarial-distillation/
+[82] Google's Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down — The Information, 2026-12-02 (news)
+    https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack
+[83] Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek — TechCrunch, 2026-09-10 (news)
+    https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/
+[84] Anthropic's IPO: What Its S-1 Reveals About The AI Boom — Forbes, 2026-10-26 (news)
+    https://www.forbes.com/sites/ronschmelzer/2026/10/26/anthropic-ipo-ai-boom-valuation-risks/
 
 ================================================================================================
 7. DEVELOPER PERSPECTIVE — HOW TO DISTILL AN LLM: TOOLING, PLATFORMS AND RECIPES (2026)
@@ -7267,7 +7461,7 @@ SOURCES CITED BY THE LIBRARY (66)
 
 Page:    https://global-distillation.com/timeline
 Data:    https://global-distillation.com/data/timeline.json
-Updated: 2026-09-03
+Updated: 2026-12-22
 
 SUMMARY
 --------
@@ -7282,35 +7476,41 @@ frontier lab's API outputs. By 2026 distillation was a national-security issue: 
 OpenAI and Google all disclosed industrial-scale extraction campaigns within eleven days of each
 other in February, the White House issued National Security and Technology Memorandum 4 on
 adversarial distillation, and Congress advanced the Deterring American AI Model Theft Act and
-the BLADE Act while Beijing publicly rejected the whole framing. This timeline records 130 dated
-events across research, product, market, policy and legal categories, each with a source URL.
+the BLADE Act while Beijing publicly rejected the whole framing. In the last four months of 2026
+the dispute moved from accusation to institutions: US intelligence and cyber agencies named six
+China-based labs in a joint advisory, Anthropic and OpenAI published the scale of the campaigns
+against them and the defences they built in response, and Congress passed the BLADE Act's
+distillation provisions inside an export-control package that reached the President's desk on 21
+December. This timeline records 149 dated events across research, product, market, policy and
+legal categories, each with a source URL.
 
 KEY FIGURES
 -----------
 
-- Dated events in this timeline: 130 events (57 in 2026 so far)
-    Every event carries its own source URL; spans 2006-08-20 to 2026-09-03.
+- Dated events in this timeline: 149 events (76 in 2026)
+    Every event carries its own source URL; spans 2006-08-20 to 2026-12-21.
     Source: https://dl.acm.org/doi/10.1145/1150402.1150464
-- Research milestones: 38 events (29% of the record)
-    Papers and public technical reports, from Model Compression (2006) to reasoning-trace
-    extraction (2026).
+- Research milestones: 41 events (28% of the record)
+    Papers and public technical reports, from Model Compression (2006) to post-distillation
+    attacks on output defences (2026).
     Source: https://arxiv.org/abs/1503.02531
-- Product and market events: 60 events (52 product, 8 market)
+- Product and market events: 65 events (54 product, 11 market)
     Model launches, distillation-as-a-service products, pricing tiers and priced market
     reactions.
     Source: https://huggingface.co/blog/sergiopaniego/distillation-2026
-- Policy and legal events: 32 events (32 of them since January 2025)
+- Policy and legal events: 43 events (43 of them since January 2025)
     Bills, memoranda, export-control actions, lab disclosures and disputes. Almost none
     predate the DeepSeek-R1 release.
     Source: https://www.iaps.ai/research/ai-distillation-attacks-executive-and-congressional-action-can-go-further
-- Events in the last 12 months: 65 events (50% of the whole timeline)
-    From 3 September 2025 to 3 September 2026 — the period covering NSTM-4, the BLADE Act
-    and the three labs’ extraction disclosures.
-    Source: https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks
-- Span from first to last event: 20 years (2006-08-20 → 2026-09-03)
+- Events in the last 12 months: 76 events (51% of the whole timeline)
+    From 22 December 2025 to 22 December 2026, the period covering the three labs’
+    extraction disclosures, NSTM-4, the joint NSA, CISA and FBI advisory and passage of the
+    BLADE Act provisions by both chambers.
+    Source: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a
+- Span from first to last event: 20 years (2006-08-20 → 2026-12-21)
     First: Bucila, Caruana and Niculescu-Mizil publish 'Model Compression' at KDD 2006.
-    Last: OpenAI launches GPT-6 Astra at $10/$50 per million tokens.
-    Source: https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html
+    Last: House passes the export-control package 331 to 0, sending it to the President.
+    Source: https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
 
 ERAS
 --------
@@ -7401,6 +7601,19 @@ ERAS
    hidden traces.
    Sources: https://arxiv.org/abs/2504.13146  https://www.anthropic.com/news/claude-text-watermark  https://www.techbrew.com/stories/openai-anthropic-google-distillation-collab  https://arxiv.org/abs/2608.09867
 
+9. Autumn 2026: distillation moves from accusation to advisory, defence and statute
+   Between September and December 2026 four things changed. The US government put the
+   allegation in a formal joint advisory (AA26-251A) naming six China-based labs. Anthropic
+   disclosed a single campaign of more than 151 million exchanges, five times the previous
+   largest. The two most-targeted labs published measured defences: Anthropic reports
+   extractable reasoning down 10 to 100 times, and OpenAI reports extraction success down
+   from 54.0% to 0.2%. And Congress passed distillation legislation for the first time, when
+   the BLADE Act travelled inside the Export Controls Modernization Act through the Senate
+   by unanimous consent and the House 331 to 0. As of 22 December 2026 the bill is unsigned,
+   no court has ruled on API-output distillation, and research published in the same period
+   shows output-poisoning defences can be undone by reinforcement learning.
+   Sources: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a  https://www.anthropic.com/threat-intelligence-report-september-2026  https://www.anthropic.com/news/distillation-defenses  https://openai.com/index/combatting-adversarial-distillation/  https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/  https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252  https://arxiv.org/abs/2609.35699
+
 
 TABLES
 --------
@@ -7424,7 +7637,7 @@ Year | Research (events) | Product (events) | Market (events) | Policy (events) 
 2023 | 8 | 0 | 0 | 0 | 0 | 8 | https://crfm.stanford.edu/2023/03/13/alpaca.html
 2024 | 3 | 12 | 0 | 0 | 0 | 15 | https://en.wikipedia.org/wiki/Gemma_(language_model)
 2025 | 11 | 16 | 2 | 7 | 2 | 38 | https://novasky-ai.github.io/posts/sky-t1/
-2026 | 4 | 24 | 6 | 15 | 8 | 57 | https://en.wikipedia.org/wiki/Apple_Intelligence
+2026 | 7 | 26 | 9 | 20 | 14 | 76 | https://en.wikipedia.org/wiki/Apple_Intelligence
 
   Notes: Derived from this file's timeline array; every underlying event carries its own
   source URL. Coverage is denser for 2025-2026 because distillation only became a policy and
@@ -7451,7 +7664,7 @@ CHART: Distillation events per year, stacked by category  [id: events-per-year-s
   2023 | 8
   2024 | 3
   2025 | 11
-  2026 | 4
+  2026 | 7
   Year | Product (events)
   2006 | 0
   2014 | 0
@@ -7465,7 +7678,7 @@ CHART: Distillation events per year, stacked by category  [id: events-per-year-s
   2023 | 0
   2024 | 12
   2025 | 16
-  2026 | 24
+  2026 | 26
   Year | Market (events)
   2006 | 0
   2014 | 0
@@ -7479,7 +7692,7 @@ CHART: Distillation events per year, stacked by category  [id: events-per-year-s
   2023 | 0
   2024 | 0
   2025 | 2
-  2026 | 6
+  2026 | 9
   Year | Policy (events)
   2006 | 0
   2014 | 0
@@ -7493,7 +7706,7 @@ CHART: Distillation events per year, stacked by category  [id: events-per-year-s
   2023 | 0
   2024 | 0
   2025 | 7
-  2026 | 15
+  2026 | 20
   Year | Legal (events)
   2006 | 0
   2014 | 0
@@ -7507,14 +7720,14 @@ CHART: Distillation events per year, stacked by category  [id: events-per-year-s
   2023 | 0
   2024 | 0
   2025 | 2
-  2026 | 8
+  2026 | 14
   Notes: Shows the shift from a purely research topic (2006-2022) to a product story (2024)
   and then a policy and legal story (2025-2026). 2026 is partial: it covers 1 January to 3
   September 2026.
   Sources: https://huggingface.co/blog/sergiopaniego/distillation-2026
   https://www.cnas.org/publications/reports/adversarial-distillation
 
-CHART: Cumulative distillation events, 2006 to September 2026  [id: cumulative-events, type: line, unit: events]
+CHART: Cumulative distillation events, 2006 to December 2026  [id: cumulative-events, type: line, unit: events]
   Year | Cumulative events (events)
   2006 | 1
   2014 | 2
@@ -7528,7 +7741,7 @@ CHART: Cumulative distillation events, 2006 to September 2026  [id: cumulative-e
   2023 | 20
   2024 | 35
   2025 | 73
-  2026 | 130
+  2026 | 149
   Notes: The curve is close to flat for the first fifteen years and then near-vertical from
   2024, when distillation simultaneously became a cloud product, a pricing tier and a
   national-security file.
@@ -7537,18 +7750,18 @@ CHART: Cumulative distillation events, 2006 to September 2026  [id: cumulative-e
 
 CHART: Share of timeline events by category  [id: events-by-category-donut, type: donut, unit: events]
   Category | Events (events)
-  Research | 38
-  Product | 52
-  Market | 8
-  Policy | 22
-  Legal | 10
+  Research | 41
+  Product | 54
+  Market | 11
+  Policy | 27
+  Legal | 16
   Notes: Product and research events dominate the record, but policy and legal events are
-  concentrated almost entirely in the 20 months from January 2025.
+  concentrated almost entirely in the 24 months from January 2025.
   Sources:
   https://www.iaps.ai/research/ai-distillation-attacks-executive-and-congressional-action-can-go-further
 
 
-EVERY DATED EVENT (130)
+EVERY DATED EVENT (149)
 -----------------------
 
 2006-08-20 | research | Bucila, Caruana and Niculescu-Mizil publish 'Model Compression' at KDD 2006
@@ -8181,9 +8394,154 @@ EVERY DATED EVENT (130)
     the input price of GPT-5.4 mini it resets the gap that the next distilled tier will have
     to close.
     Source: https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html
+2026-09-08 | policy | NSA, CISA and FBI issue a joint advisory naming six China-based labs
+    Advisory AA26-251A says DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.ai have
+    run industrial-scale distillation campaigns against Claude, GPT, Gemini and Grok models
+    since at least late 2024, extracting billions of tokens. It puts an allegation
+    previously made by the labs and the White House into a formal advisory from intelligence
+    and cyber agencies. It recommends stronger identity checks, behavioural detection and
+    altering responses to suspected distillers. A Chinese embassy spokesman rejected the
+    claims.
+    Source: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a
+2026-09-10 | legal | Anthropic's threat report attributes 151 million exchanges to an Alibaba campaign
+    The 154-page report, covering December 2025 to August 2026, describes distillation
+    campaigns by seven China-based labs. Anthropic attributes more than 151 million
+    exchanges to Alibaba between May and July 2026, peaking near 3 million a day across more
+    than 3,500 accounts it calls fraudulent, and calls it the largest distillation attack it
+    has measured. It attributes more than 23 million exchanges to Moonshot, more than 12.1
+    million over 14 days in July to DeepSeek, and more than 3.4 million to Zhipu. These are
+    Anthropic's own attributions; press tallies of the total range from about 190 to 200
+    million.
+    Source: https://www.anthropic.com/threat-intelligence-report-september-2026
+2026-09-24 | policy | Trump and Xi agree an AI dialogue and an incident channel; distillation is left out
+    At their Washington meeting the two governments agreed to open a US-China AI dialogue,
+    with a follow-up meeting scheduled for November, and to set up a bilateral channel for
+    AI incidents. The Council on Foreign Relations' account of the outcomes records no
+    agreement on distillation, despite calls for Washington to raise it.
+    Source: https://www.cfr.org/articles/the-limits-of-trump-and-xis-photo-op-summit
+2026-09-28 | market | Nvidia's Jensen Huang calls distillation 'competition', not theft
+    Asked on CNBC's Squawk Box whether training on a rival model's outputs is robbery, Huang
+    answers that it is competition, and says a vendor that objects should know its customers
+    and switch the service off. The remark puts the chief executive of the main supplier of
+    AI training hardware at odds with Treasury Secretary Bessent, who had called the
+    practice theft in July.
+    Source: https://www.cnbc.com/2026/09/28/nvidias-jensen-huang-ai-distillation-china.html
+2026-09-30 | legal | OpenAI attributes a reasoning-extraction campaign to individuals associated with Moonshot
+    OpenAI reports a campaign that began on 1 July, peaked on 24 and 25 July with about
+    16,000 requests from more than 4,000 users, and was fully disrupted by 28 July. The
+    operators copied encrypted reasoning from one conversation into another and asked a
+    model to decrypt it. OpenAI counts these as attempts, not successes, and says it is
+    unclear whether a single actor ran all of them. It closed the replay pathway and shared
+    findings through the Frontier Model Forum.
+    Source: https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/
+2026-09 | research | 'Distillation Defenses Easily Break After Reinforcement Learning'
+    Javaheri, Panfilov, Britton, Gal and Gideoni argue that defences are tested only
+    immediately after distillation, while a realistic attacker follows with reinforcement
+    learning. In their experiments a student distilled from antidistillation-sampled output
+    looks degraded at first but recovers to the unpoisoned baseline after RL at low and mild
+    poisoning levels (about 41% against 40.6% average accuracy for Qwen2.5-0.5B).
+    Output-poisoning defences therefore need to be evaluated after the attacker's whole
+    pipeline.
+    Source: https://arxiv.org/abs/2609.35699
+2026-10-12 | product | Anthropic says new defences cut extractable reasoning by 10 to 100 times
+    Anthropic describes 'preserved thinking', which stops earlier reasoning being edited or
+    read back by weaker models, and a two-stage classifier with a stated false-positive rate
+    under 0.1%. It reports that reasoning extractable by distillers on its platform fell 10
+    to 100 times or more, that tens of thousands of linked accounts were banned, often
+    within two hours, and that since 24 September it charges for requests blocked by these
+    safeguards. It also reports why the reasoning matters: a model trained on full
+    transcripts scored 80.4% on SWE-bench Verified against 71.8% with summarised ones.
+    Source: https://www.anthropic.com/news/distillation-defenses
+2026-10-19 | legal | OpenCode calls a breach affecting 1.4% of users a 'distillation attack'; the label is disputed
+    The AI coding tool says attackers ran up charges on customers' model accounts, affecting
+    1.4% of Console users; some users report bills above USD 1,000. OpenCode describes it as
+    a large-scale distillation attack without saying how it happened. TechCrunch reports
+    that sceptics see an ordinary credential breach whose use for distillation remains
+    unproven.
+    Source: https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/
+2026-10-26 | market | Anthropic files to go public and lists distillation as a risk factor
+    Anthropic's S-1, filed with the SEC on 26 October, tells investors that competitors and
+    other third parties have tried, and will keep trying, to replicate or distil its models,
+    and that countermeasures may force it to limit features or usability. Morningstar
+    singles the passage out as a competitive risk particular to the company.
+    Source: https://www.morningstar.com/stocks/anthropics-s-1-risks-humanity-other-warnings
+2026-10-28 | legal | The Information: DeepSeek and Moonshot relied on GPT-6 Astra outputs for their latest models
+    Citing people with direct knowledge, The Information reports that DeepSeek's V4.1-Flash
+    update of 17 October and Moonshot's Kimi K3.1 Pro were trained heavily on outputs from
+    OpenAI's GPT-6 Astra. Reuters carried the report the next day. No logs or volumes have
+    been published and none of the three companies has confirmed it, so it stands as a
+    single-outlet report from unnamed sources.
+    Source: https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/
+2026-11-20 | product | OpenAI reports reasoning-extraction success falling from 54.0% to 0.2%
+    In OpenAI's own adaptive red-team tests across six attacker models, attempts to recover
+    protected reasoning from an earlier request succeeded 54.0% of the time against GPT-6
+    Astra with its original safeguards and 0.2% against GPT-6.2 Astra. For the current
+    request the figures are 22.9% and 0.9%. OpenAI says weekly enforcement has ranged from
+    thousands to tens of thousands of accounts, announces a consistent-standards policy for
+    partners that serve its models, and backs legislation to identify and sanction foreign
+    extractors.
+    Source: https://openai.com/index/combatting-adversarial-distillation/
+2026-11 | legal | Berkeley Technology Law Journal: no existing doctrine cleanly reaches API-output distillation
+    A survey of copyright, trade secret, contract and computer-fraud law finds four partial
+    answers and no complete one: model outputs are often not copyrightable, and a competitor
+    can route queries through intermediaries to avoid a contract with the provider. It notes
+    that both distillation bills were still in committee at the time of writing.
+    Source: https://btlj.org/2026/11/learning-or-extraction-the-legal-gray-zone-of-ai-model-distillation/
+2026-11 | research | 'Fingerprinting the Dispatchers behind Distributed Model Extraction'
+    Khilar shows that request-start and stream-end timestamps can reveal which accounts
+    share one client-side dispatcher. From a 20% seed of known accounts, timing alone ranks
+    the remaining keys at AUC 0.92 to 1.00 within 20 minutes, including on a production
+    trace of 1,611 to 3,069 real accounts. An attacker who pins each worker to one key
+    avoids detection but keeps only 55 to 61% of its throughput under binding quotas.
+    Source: https://arxiv.org/abs/2611.06661
+2026-12-02 | legal | The Information: Chinese developers shift distillation efforts to Google's Gemini 4
+    After Anthropic and OpenAI tightened their defences, Chinese AI developers turned to
+    Gemini 4 Carbon and Neon, according to The Information, which does not name the firms.
+    Google DeepMind is reported to be banning suspicious accounts and preparing further
+    measures, and staff at Chinese developers say the gains so far are limited. The report
+    suggests that defences at one lab displace extraction to the next rather than ending it.
+    Source: https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack
+2026-12-16 | policy | House fails to pass the FY2027 NDAA that carried the BLADE distillation provisions
+    A motion to suspend the rules and pass H.R. 11244 fails 205 to 216, well short of two
+    thirds, after two rules for the bill had already been voted down. The compromise text
+    released on 8 December carried the BLADE Act as a subtitle: a presidential assessment of
+    model extraction attacks within 90 days, a public AI Model Extraction Attackers List, an
+    Entity List decision within 210 days and discretionary sanctions on fraudulent account
+    network providers. The failure sends the export-control and distillation provisions
+    looking for another vehicle.
+    Source: https://clerk.house.gov/evs/2026/roll366.xml
+2026-12-20 | policy | Senate passes an export-control package that includes the BLADE Act
+    In a weekend session the Senate passes the Export Controls Modernization Act (S. 6088)
+    by unanimous consent. Bloomberg reports that it bundles the AI Overwatch Act, the Chip
+    Security Act and the MATCH Act with the BLADE Act on distillation, all lifted from the
+    stalled defence bill. It is the first time either chamber has passed distillation
+    legislation.
+    Source: https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/
+2026-12-20 | market | Financial Times: Z.ai and MiniMax shares are about 80% below their peaks
+    The Financial Times reports gloom across China's AI sector as the performance gap with
+    US models widens following US chip restrictions and anti-distillation measures. Shares
+    in Z.ai and MiniMax, both listed in Hong Kong in January 2026, have fallen roughly 80%
+    from their peaks. The report attributes the fall to several pressures together; it does
+    not isolate the effect of distillation curbs.
+    Source: https://www.techmeme.com/261221/p12
+2026-12-21 | policy | House passes the export-control package 331 to 0, sending it to the President
+    The House clears S. 6088 without amendment under suspension of the rules, so the Senate
+    does not need to act again. The bill goes to President Trump, and the White House had
+    not said whether he would sign it. As of 22 December 2026 it has not been signed, so the
+    distillation provisions are passed by Congress but not yet law.
+    Source: https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
+2026-12 | research | Study uses ByteDance as a control to estimate what distillation is worth
+    Xu and Huang compare ByteDance, which banned distillation internally in August, with the
+    Chinese developers accused of it. After a 4.04-point correction for self-reported
+    scores, ByteDance's 2026 flagships trail the US frontier by about 7.2 months, roughly
+    the same as the accused developers' best models. The accused developers score 2.6 to 4.5
+    months ahead of US models with comparable training compute, which is consistent with a
+    benefit from distillation, but the authors say they cannot separate that from other
+    explanations.
+    Source: https://arxiv.org/abs/2612.11833
 
 
-SOURCES CITED BY THE TIMELINE (111)
+SOURCES CITED BY THE TIMELINE (133)
 -----------------------------------
 
 [1] Model Compression (KDD 2006) — ACM, 2006-08-20 (paper)
@@ -8408,6 +8766,50 @@ SOURCES CITED BY THE TIMELINE (111)
     https://en.wikipedia.org/wiki/Moonshot_AI
 [111] Anthropic newsroom — Anthropic, 2026-09-01 (blog)
     https://www.anthropic.com/news
+[112] Advisory AA26-251A: China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies — CISA, NSA and FBI, 2026-09-08 (docs)
+    https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a
+[113] Detecting and countering misuse of AI: September 2026 — Anthropic, 2026-09-10 (blog)
+    https://www.anthropic.com/threat-intelligence-report-september-2026
+[114] The Limits of Trump and Xi's Photo-Op Summit — Council on Foreign Relations, 2026-09-27 (news)
+    https://www.cfr.org/articles/the-limits-of-trump-and-xis-photo-op-summit
+[115] Jensen Huang says AI distillation is 'competition' — CNBC, 2026-09-28 (news)
+    https://www.cnbc.com/2026/09/28/nvidias-jensen-huang-ai-distillation-china.html
+[116] Disrupting a coordinated model-distillation campaign — OpenAI, 2026-09-30 (blog)
+    https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/
+[117] Strengthening our defenses against distillation attacks — Anthropic, 2026-10-12 (blog)
+    https://www.anthropic.com/news/distillation-defenses
+[118] Hackers hit AI coding tool OpenCode, running up charges on users' AI accounts — TechCrunch, 2026-10-19 (news)
+    https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/
+[119] Anthropic's S-1: Risks to Humanity and Other Warnings — Morningstar, 2026-11-12 (news)
+    https://www.morningstar.com/stocks/anthropics-s-1-risks-humanity-other-warnings
+[120] DeepSeek, Moonshot used OpenAI's GPT-6 Astra to train latest models, The Information reports — Reuters, 2026-10-29 (news)
+    https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/
+[121] Learning or Extraction? The Legal Gray Zone of AI Model Distillation — Berkeley Technology Law Journal, 2026-11 (news)
+    https://btlj.org/2026/11/learning-or-extraction-the-legal-gray-zone-of-ai-model-distillation/
+[122] Combatting adversarial distillation — OpenAI, 2026-11-20 (blog)
+    https://openai.com/index/combatting-adversarial-distillation/
+[123] Google's Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down — The Information, 2026-12-02 (news)
+    https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack
+[124] Roll Call 366: H.R. 11244, National Defense Authorization Act for Fiscal Year 2027, motion to suspend the rules and pass — Clerk of the U.S. House of Representatives, 2026-12-16 (law)
+    https://clerk.house.gov/evs/2026/roll366.xml
+[125] AI chip export controls pass US Senate in measure aimed at China — Bloomberg via The Spokesman-Review, 2026-12-20 (news)
+    https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/
+[126] House unanimously passes chip export control package after Senate does the same — ABC News, 2026-12-21 (news)
+    https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
+[127] Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs — Financial Times, as indexed by Techmeme, 2026-12-20 (news)
+    https://www.techmeme.com/261221/p12
+[128] Distillation Defenses Easily Break After Reinforcement Learning — arXiv, 2026-09 (paper)
+    https://arxiv.org/abs/2609.35699
+[129] Fingerprinting the Dispatchers behind Distributed Model Extraction — arXiv, 2026-11 (paper)
+    https://arxiv.org/abs/2611.06661
+[130] Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study — arXiv, 2026-12 (paper)
+    https://arxiv.org/abs/2612.11833
+[131] Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek — TechCrunch, 2026-09-10 (news)
+    https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/
+[132] Anthropic's IPO: What Its S-1 Reveals About The AI Boom — Forbes, 2026-10-26 (news)
+    https://www.forbes.com/sites/ronschmelzer/2026/10/26/anthropic-ipo-ai-boom-valuation-risks/
+[133] NDAA Deal Would Raise ECRA Civil Penalty Cap and Target AI Distillation — TIMEWELL, 2026-12-12 (news)
+    https://timewell.jp/en/columns/ndaa-fy2027-ecra-penalties-ai-distillation
 
 ================================================================================================
 11. GLOSSARY
@@ -8849,5 +9251,5 @@ White-box vs black-box distillation [academic]
     it works through any API — which is why it dominates the reasoning-distillation
     literature and why it raises terms-of-service questions.
 ================================================================================================
-END OF DIGEST — Global Distillation, "How frontier intelligence is compressed, priced and contested", https://global-distillation.com/, accessed <date>. Dataset updated 2026-09-04.
+END OF DIGEST — Global Distillation, "How frontier intelligence is compressed, priced and contested", https://global-distillation.com/, accessed <date>. Dataset updated 2026-12-22.
 ================================================================================================

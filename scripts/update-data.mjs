@@ -7,7 +7,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 const OUT = new URL("../data/live.json", import.meta.url);
-const UA = "global-distillation/0.1 (https://github.com/hales/global-distillation)";
+const UA = "global-distillation/0.1 (https://github.com/alessoh/global-distillation)";
 const TIMEOUT_MS = 20_000;
 const ARXIV_DELAY_MS = 3_000; // arXiv API policy: one request every 3 s
 const FIRST_YEAR = 2015;

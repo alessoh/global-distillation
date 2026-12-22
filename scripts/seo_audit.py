@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ORIGIN = "https://global-distillation.com"
 ROUTES = ["", "academic", "financial", "political", "company", "developer",
-          "customer", "library", "timeline", "compare", "methodology"]
+          "customer", "library", "timeline", "compare", "methodology", "about"]
 AI_AGENTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot",
              "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended"]
 BLOCKING_OK = {"application/ld+json", "importmap", "module"}

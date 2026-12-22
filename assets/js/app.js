@@ -2,7 +2,7 @@
 // Module contract lives in BUILD-CONTRACT.md. Do not change exports without updating it.
 
 import { mountHero } from './hero.js';
-import { renderSection, renderOverview, renderCompare, renderMethodology } from './render.js';
+import { renderSection, renderOverview, renderCompare, renderMethodology, renderAbout } from './render.js';
 import { renderLibrary, openMethod } from './library.js';
 import { initPalette, buildIndex } from './palette.js';
 
@@ -18,6 +18,7 @@ export const ROUTES = [
   { id: 'timeline',    label: 'Timeline',   sub: '2006 to today',                  group: 'reference',  file: 'timeline' },
   { id: 'compare',     label: 'Compare',    sub: 'Build your own comparison',      group: 'reference',  file: null },
   { id: 'methodology', label: 'Methodology', sub: 'How this compendium is built',  group: 'hidden',     file: null },
+  { id: 'about',       label: 'About',       sub: 'Who publishes this, and why',   group: 'hidden',     file: null },
 ];
 
 const NAV_IDS = ['overview','academic','financial','political','company','developer','customer','library','timeline'];
@@ -177,6 +178,11 @@ async function route() {
     } else if (r.id === 'methodology') {
       await Promise.all(ROUTES.filter((x) => x.file).map((x) => loadPerspective(x.file)));
       renderMethodology(view, { data, live });
+    } else if (r.id === 'about') {
+      // The page's copy lives in data/about.json, the same file the prerenderer reads.
+      const about = await fetch('/data/about.json', { cache: 'no-cache' })
+        .then((x) => (x.ok ? x.json() : null)).catch(() => null);
+      renderAbout(view, { about, data, live });
     } else if (r.id === 'compare') {
       await Promise.all(['customer', 'financial'].map(loadPerspective));
       renderCompare(view, { data, live });

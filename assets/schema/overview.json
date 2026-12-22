@@ -36,7 +36,19 @@
       },
       "sameAs": [
         "https://github.com/alessoh/global-distillation"
-      ]
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AI-Hive"
+      },
+      "email": "info@hpeteralesso.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "editorial and corrections",
+        "email": "info@hpeteralesso.com",
+        "url": "https://global-distillation.com/about",
+        "availableLanguage": "en"
+      }
     },
     {
       "@type": "WebPage",
@@ -63,7 +75,7 @@
       "breadcrumb": {
         "@id": "https://global-distillation.com/#breadcrumb"
       },
-      "dateModified": "2026-09-04"
+      "dateModified": "2026-12-22"
     },
     {
       "@type": "BreadcrumbList",
@@ -130,8 +142,8 @@
       "publisher": {
         "@id": "https://global-distillation.com/#org"
       },
-      "dateModified": "2026-09-04",
-      "temporalCoverage": "2006-08-20/2026-09-04",
+      "dateModified": "2026-12-22",
+      "temporalCoverage": "2006-08-20/2026-12-22",
       "includedInDataCatalog": {
         "@id": "https://global-distillation.com/data/#catalog"
       },
@@ -159,8 +171,8 @@
       "publisher": {
         "@id": "https://global-distillation.com/#org"
       },
-      "dateModified": "2026-09-03",
-      "temporalCoverage": "2024-10-01/2026-09-03",
+      "dateModified": "2026-12-22",
+      "temporalCoverage": "2024-10-01/2026-12-22",
       "includedInDataCatalog": {
         "@id": "https://global-distillation.com/data/#catalog"
       },
@@ -188,8 +200,8 @@
       "publisher": {
         "@id": "https://global-distillation.com/#org"
       },
-      "dateModified": "2026-09-04",
-      "temporalCoverage": "2022-10-07/2026-09-04",
+      "dateModified": "2026-12-22",
+      "temporalCoverage": "2022-10-07/2026-12-22",
       "includedInDataCatalog": {
         "@id": "https://global-distillation.com/data/#catalog"
       },
@@ -217,8 +229,8 @@
       "publisher": {
         "@id": "https://global-distillation.com/#org"
       },
-      "dateModified": "2026-09-03",
-      "temporalCoverage": "2024-05-14/2026-10-15",
+      "dateModified": "2026-12-22",
+      "temporalCoverage": "2024-05-14/2026-12-22",
       "includedInDataCatalog": {
         "@id": "https://global-distillation.com/data/#catalog"
       },
@@ -333,8 +345,8 @@
       "publisher": {
         "@id": "https://global-distillation.com/#org"
       },
-      "dateModified": "2026-09-03",
-      "temporalCoverage": "2006-08-20/2026-09-03",
+      "dateModified": "2026-12-22",
+      "temporalCoverage": "2006-08-20/2026-12-22",
       "includedInDataCatalog": {
         "@id": "https://global-distillation.com/data/#catalog"
       },

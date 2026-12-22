@@ -1,7 +1,7 @@
 {
   "perspective": "company",
   "title": "Which AI labs use distillation, which sell it, and which ban it",
-  "updated": "2026-09-03",
+  "updated": "2026-12-22",
   "summary": "Every major AI lab now uses knowledge distillation to build its small and mid-tier models: Google states in the Gemini 2.5 report that all models 'Flash size and below' are distilled, Meta co-distilled Llama 4 Maverick from the 2-trillion-parameter Behemoth, Qwen3's small models are 'strong-to-weak' distilled from Qwen3-235B, and Apple retrains its 3B on-device model with a distillation loss from a 64-expert MoE teacher. Three hyperscalers have shipped distillation as a product - OpenAI Model Distillation (Oct 2024), Azure OpenAI stored completions (2024) and Amazon Bedrock Model Distillation (GA May 2025) - while Google's Vertex Gemini distillation is so far documented only as a pre-GA, allowlist-only service that prohibits production use. Open-source toolkits from Hugging Face (TRL GKD, Open R1) and Arcee (DistillKit) commoditised the technique, and open-weight licenses from DeepSeek, Qwen, Mistral, Moonshot, MiniMax, Zhipu, NVIDIA and Hugging Face expressly permit derivative distillation. The same companies police distillation of their own outputs through terms-of-service clauses - OpenAI, Anthropic, Google, xAI and Cohere all bar training competing models - and the dispute escalated from OpenAI's January 2025 claims against DeepSeek to Anthropic's February 2026 report of 24,000 fraudulent accounts, its June 2026 letter to the Senate Banking Committee alleging a 28.8-million-interaction campaign by Alibaba, and White House memorandum NSTM-4 in April 2026. The split is not purely US-versus-China: in April 2026 Elon Musk conceded under oath that xAI had 'partly' used OpenAI's technology to train its own models.",
   "stats": [
     {
@@ -14,11 +14,11 @@
     },
     {
       "label": "Largest single distillation attack reported (Alibaba/Qwen on Claude)",
-      "value": 28800000,
+      "value": 151000000,
       "unit": "interactions",
-      "delta": "25,000 accounts in ~6 weeks",
-      "note": "Per White House OSTP director Kratsios and Anthropic's June 2026 letter to the Senate; Alibaba banned Claude Code internally two weeks later",
-      "source": "https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/"
+      "delta": "vs 28.8M disclosed in June 2026",
+      "note": "Anthropic's 10 September 2026 threat report: more than 151M exchanges between May and July 2026, peaking near 3M a day across more than 3,500 accounts. Supersedes the 28.8M campaign in its June 2026 Senate letter.",
+      "source": "https://www.anthropic.com/threat-intelligence-report-september-2026"
     },
     {
       "label": "Companies profiled that publicly document a distilled model",
@@ -154,6 +154,17 @@
         "https://www.latent.space/p/ainews-anthropic-accuses-deepseek",
         "https://www.cnbc.com/2026/09/03/anthropic-distillation-battle-turns-to-dark-web-china-concerns-swell.html",
         "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rRmql_jJcxb4/v0"
+      ]
+    },
+    {
+      "title": "By late 2026 the two most-targeted labs publish measured defences, and extraction moves on",
+      "detail": "Anthropic (12 October) reports that preserved thinking and a two-stage classifier cut the reasoning distillers could extract by 10 to 100 times, at the cost of turning away paying traffic. OpenAI (20 November) reports that attempts to recover protected reasoning fell from 54.0% on GPT-6 Astra to 0.2% on GPT-6.2 Astra in its own tests. Both figures are vendor-reported and untested by outsiders. On 2 December The Information reported that Chinese developers had shifted to Google's Gemini 4, and Anthropic's S-1 lists distillation as an investor risk, including the risk that countermeasures reduce usability.",
+      "audience": ["company", "developer", "customer"],
+      "sources": [
+        "https://www.anthropic.com/news/distillation-defenses",
+        "https://openai.com/index/combatting-adversarial-distillation/",
+        "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+        "https://www.morningstar.com/stocks/anthropics-s-1-risks-humanity-other-warnings"
       ]
     }
   ],
@@ -335,7 +346,12 @@
         { "date": "2026-02", "accuser": "Google (Threat Intelligence Group)", "accused": "Suspected state-aligned actors (China, Russia, North Korea) plus commercial firms and researchers", "exchanges": 100000, "accounts": null, "claim": "Gemini hit with 100,000+ structured prompts in an apparent cloning attempt; Google classifies model extraction as IP theft", "outcome": "Google joined FMF intel sharing (April 2026)", "_source": "https://www.nbcnews.com/tech/security/google-gemini-hit-100000-prompts-cloning-attempt-rcna258657" },
         { "date": "2026-04-30", "accuser": "OpenAI litigation / sworn testimony (Musk v. OpenAI)", "accused": "xAI", "exchanges": null, "accounts": null, "claim": "Musk conceded under cross-examination that xAI had 'partly' used OpenAI's technology: 'Generally A.I. companies distill other A.I. companies.'", "outcome": "On-the-record admission by a company whose own terms prohibit distilling; litigation ongoing", "_source": "https://www.forbesafrica.com/current-affairs/2026/05/01/musk-admits-distilling-openai-data-for-his-xai-heres-why-thats-controversial" },
         { "date": "2026-06-10", "accuser": "Anthropic (letter to US Senate Banking Committee: Chair Tim Scott, Ranking Member Elizabeth Warren)", "accused": "Alibaba (Qwen)", "exchanges": 28800000, "accounts": 25000, "claim": "'the largest known distillation attack' on Anthropic; ~6 weeks (22 April - 5 June)", "outcome": "Reported by CNBC 2026-06-24; Alibaba banned Claude Code for staff from 2026-07-10", "_source": "https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html" },
-        { "date": "2026-07-22", "accuser": "White House OSTP (Kratsios)", "accused": "Moonshot AI", "exchanges": null, "accounts": null, "claim": "Distilled Anthropic's Fable model to build Kimi K3 ('first open 2.8 trillion parameter model') using an internal platform and GB300 servers", "outcome": "Moonshot did not respond", "_source": "https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/" }
+        { "date": "2026-07-22", "accuser": "White House OSTP (Kratsios)", "accused": "Moonshot AI", "exchanges": null, "accounts": null, "claim": "Distilled Anthropic's Fable model to build Kimi K3 ('first open 2.8 trillion parameter model') using an internal platform and GB300 servers", "outcome": "Moonshot did not respond", "_source": "https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/" },
+        { "date": "2026-09-10", "accuser": "Anthropic (September 2026 threat intelligence report)", "accused": "Alibaba (Qwen)", "exchanges": 151000000, "accounts": 3500, "claim": "'the largest distillation attack we have ever measured'; May to July 2026, peaking near 3 million exchanges a day", "outcome": "Accounts banned; traffic shifted to a second pool of accounts after the first was blocked", "_source": "https://www.anthropic.com/threat-intelligence-report-september-2026" },
+        { "date": "2026-09-10", "accuser": "Anthropic (September 2026 threat intelligence report)", "accused": "Moonshot AI", "exchanges": 23000000, "accounts": 5380, "claim": "Kimi customer requests silently relayed to Claude and the exchanges kept; the account figure is the relay network over a 10-day window", "outcome": "Accounts banned", "_source": "https://www.anthropic.com/threat-intelligence-report-september-2026" },
+        { "date": "2026-09-10", "accuser": "Anthropic (September 2026 threat intelligence report)", "accused": "DeepSeek", "exchanges": 12100000, "accounts": null, "claim": "More than 12.1 million exchanges over 14 days in July 2026", "outcome": "Accounts banned; DeepSeek gave no detailed public response", "_source": "https://www.anthropic.com/threat-intelligence-report-september-2026" },
+        { "date": "2026-09-10", "accuser": "Anthropic (September 2026 threat intelligence report)", "accused": "Zhipu AI (Z.ai)", "exchanges": 3400000, "accounts": null, "claim": "Targeted cyber reasoning; Anthropic later tied the activity to GLM-5.3 development", "outcome": "Accounts banned", "_source": "https://www.anthropic.com/threat-intelligence-report-september-2026" },
+        { "date": "2026-09-30", "accuser": "OpenAI", "accused": "Individuals associated with Moonshot AI", "exchanges": 16000, "accounts": 4000, "claim": "Reasoning-extraction requests on 24 and 25 July 2026; the figures are requests and users, and count attempts rather than successes", "outcome": "Fully disrupted by 28 July 2026", "_source": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/" }
       ],
       "notes": "Exchange counts are the accusers' figures and have not been independently verified. The Google figure is a count of structured prompts reported by Google Threat Intelligence Group (via NBC News), not a per-lab exchange total comparable to Anthropic's.",
       "sources": [
@@ -524,14 +540,19 @@
             { "x": "DeepSeek (Feb 2026)", "y": 0.15 },
             { "x": "Moonshot AI (Feb 2026)", "y": 3.4 },
             { "x": "MiniMax (Feb 2026)", "y": 13.0 },
-            { "x": "Alibaba / Qwen (Jun 2026)", "y": 28.8 }
+            { "x": "Alibaba / Qwen (Jun 2026)", "y": 28.8 },
+            { "x": "DeepSeek (Sep 2026)", "y": 12.1 },
+            { "x": "Moonshot AI (Sep 2026)", "y": 23.0 },
+            { "x": "Zhipu AI (Sep 2026)", "y": 3.4 },
+            { "x": "Alibaba / Qwen (Sep 2026)", "y": 151.0 }
           ]
         }
       ],
-      "notes": "Feb 2026 figures from Anthropic's 'Detecting and preventing distillation attacks'; Alibaba figure from Anthropic's June 2026 Senate letter as reported by CNBC and CyberScoop (25,000 accounts over ~6 weeks).",
+      "notes": "Feb 2026 figures from Anthropic's 'Detecting and preventing distillation attacks'; Alibaba figure from Anthropic's June 2026 Senate letter as reported by CNBC and CyberScoop (25,000 accounts over ~6 weeks). Sep 2026 figures from Anthropic's 'Detecting and countering misuse of AI: September 2026'; each is stated as 'more than'.",
       "sources": [
         "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
-        "https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/"
+        "https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/",
+        "https://www.anthropic.com/threat-intelligence-report-september-2026"
       ]
     },
     {
@@ -644,7 +665,14 @@
     { "date": "2026-07-22", "title": "White House accuses Moonshot of distilling Anthropic's Fable into Kimi K3", "detail": "Kratsios says Moonshot used 'a sophisticated internal platform to conduct large scale distillation' and GB300 servers; K3 billed as 'first open 2.8 trillion parameter model'.", "category": "policy", "source": "https://cyberscoop.com/white-house-accuses-moonshot-ai-anthropic-model-distillation/" },
     { "date": "2026-07-23", "title": "Google Cloud documents Gemini 3.1 Pro -> 2.5 Flash distillation service (pre-GA)", "detail": "Allowlist-only, no production use, 30-day initial access; conflicting model IDs suggest not yet a shippable product.", "category": "product", "source": "https://runtimewire.com/article/google-cloud-page-describes-gemini-distillation-service-but-its-release-status-i" },
     { "date": "2026-09-03", "title": "Anthropic: distillation fight moves to the dark web", "detail": "Head of threat intelligence Jacob Klein describes 'an entire illicit ecosystem' spinning up accounts at extreme scale to resell Claude access.", "category": "market", "source": "https://www.cnbc.com/2026/09/03/anthropic-distillation-battle-turns-to-dark-web-china-concerns-swell.html" },
-    { "date": "2026-10-15", "title": "Azure OpenAI stored completions (distillation input) scheduled to retire", "detail": "Microsoft Learn directs users to migrate to the Responses API and Agent Traces.", "category": "product", "source": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/stored-completions" }
+    { "date": "2026-09-10", "title": "Anthropic's threat report attributes 151 million exchanges to an Alibaba campaign", "detail": "The 154-page report, covering December 2025 to August 2026, describes distillation campaigns by seven China-based labs. Anthropic attributes more than 151 million exchanges to Alibaba between May and July 2026, peaking near 3 million a day across more than 3,500 accounts it calls fraudulent, and calls it the largest distillation attack it has measured. It attributes more than 23 million exchanges to Moonshot, more than 12.1 million over 14 days in July to DeepSeek, and more than 3.4 million to Zhipu. These are Anthropic's own attributions; press tallies of the total range from about 190 to 200 million.", "category": "legal", "source": "https://www.anthropic.com/threat-intelligence-report-september-2026" },
+    { "date": "2026-09-30", "title": "OpenAI attributes a reasoning-extraction campaign to individuals associated with Moonshot", "detail": "OpenAI reports a campaign that began on 1 July, peaked on 24 and 25 July with about 16,000 requests from more than 4,000 users, and was fully disrupted by 28 July. The operators copied encrypted reasoning from one conversation into another and asked a model to decrypt it. OpenAI counts these as attempts, not successes, and says it is unclear whether a single actor ran all of them. It closed the replay pathway and shared findings through the Frontier Model Forum.", "category": "legal", "source": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/" },
+    { "date": "2026-10-12", "title": "Anthropic says new defences cut extractable reasoning by 10 to 100 times", "detail": "Anthropic describes 'preserved thinking', which stops earlier reasoning being edited or read back by weaker models, and a two-stage classifier with a stated false-positive rate under 0.1%. It reports that reasoning extractable by distillers on its platform fell 10 to 100 times or more, that tens of thousands of linked accounts were banned, often within two hours, and that since 24 September it charges for requests blocked by these safeguards. It also reports why the reasoning matters: a model trained on full transcripts scored 80.4% on SWE-bench Verified against 71.8% with summarised ones.", "category": "product", "source": "https://www.anthropic.com/news/distillation-defenses" },
+    { "date": "2026-10-15", "title": "Azure OpenAI stored completions (distillation input) scheduled to retire", "detail": "Microsoft Learn directs users to migrate to the Responses API and Agent Traces.", "category": "product", "source": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/stored-completions" },
+    { "date": "2026-10-26", "title": "Anthropic files to go public and lists distillation as a risk factor", "detail": "Anthropic's S-1, filed with the SEC on 26 October, tells investors that competitors and other third parties have tried, and will keep trying, to replicate or distil its models, and that countermeasures may force it to limit features or usability. Morningstar singles the passage out as a competitive risk particular to the company.", "category": "market", "source": "https://www.morningstar.com/stocks/anthropics-s-1-risks-humanity-other-warnings" },
+    { "date": "2026-10-28", "title": "The Information: DeepSeek and Moonshot relied on GPT-6 Astra outputs for their latest models", "detail": "Citing people with direct knowledge, The Information reports that DeepSeek's V4.1-Flash update of 17 October and Moonshot's Kimi K3.1 Pro were trained heavily on outputs from OpenAI's GPT-6 Astra. Reuters carried the report the next day. No logs or volumes have been published and none of the three companies has confirmed it, so it stands as a single-outlet report from unnamed sources.", "category": "legal", "source": "https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/" },
+    { "date": "2026-11-20", "title": "OpenAI reports reasoning-extraction success falling from 54.0% to 0.2%", "detail": "In OpenAI's own adaptive red-team tests across six attacker models, attempts to recover protected reasoning from an earlier request succeeded 54.0% of the time against GPT-6 Astra with its original safeguards and 0.2% against GPT-6.2 Astra. For the current request the figures are 22.9% and 0.9%. OpenAI says weekly enforcement has ranged from thousands to tens of thousands of accounts, announces a consistent-standards policy for partners that serve its models, and backs legislation to identify and sanction foreign extractors.", "category": "product", "source": "https://openai.com/index/combatting-adversarial-distillation/" },
+    { "date": "2026-12-02", "title": "The Information: Chinese developers shift distillation efforts to Google's Gemini 4", "detail": "After Anthropic and OpenAI tightened their defences, Chinese AI developers turned to Gemini 4 Carbon and Neon, according to The Information, which does not name the firms. Google DeepMind is reported to be banning suspicious accounts and preparing further measures, and staff at Chinese developers say the gains so far are limited. The report suggests that defences at one lab displace extraction to the next rather than ending it.", "category": "legal", "source": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack" }
   ],
   "glossary": [
     { "term": "Knowledge distillation (KD)", "definition": "Training a smaller student model to match a larger teacher's output distribution (soft targets / logits) rather than only ground-truth labels; introduced by Hinton et al. 2015 and cited by Gemma 2, Gemma 3 and Llama 3.2 reports." },
@@ -737,7 +765,16 @@
     { "title": "Apple Intelligence Foundation Language Models: Tech Report 2025", "url": "https://arxiv.org/abs/2507.13575", "publisher": "Apple", "date": "2025-07", "type": "paper" },
     { "title": "Command A: An Enterprise-Ready Large Language Model", "url": "https://arxiv.org/abs/2504.00698", "publisher": "Cohere", "date": "2025-04-01", "type": "paper" },
     { "title": "Cohere Terms of Use", "url": "https://cohere.com/terms-of-use", "publisher": "Cohere", "date": "2022-09-07", "type": "law" },
-    { "title": "C4AI Command R7B model card", "url": "https://huggingface.co/CohereLabs/c4ai-command-r7b-12-2024", "publisher": "Cohere Labs / Hugging Face", "date": "2024-12", "type": "docs" }
+    { "title": "C4AI Command R7B model card", "url": "https://huggingface.co/CohereLabs/c4ai-command-r7b-12-2024", "publisher": "Cohere Labs / Hugging Face", "date": "2024-12", "type": "docs" },
+    { "title": "Detecting and countering misuse of AI: September 2026", "url": "https://www.anthropic.com/threat-intelligence-report-september-2026", "publisher": "Anthropic", "date": "2026-09-10", "type": "blog" },
+    { "title": "Disrupting a coordinated model-distillation campaign", "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/", "publisher": "OpenAI", "date": "2026-09-30", "type": "blog" },
+    { "title": "Strengthening our defenses against distillation attacks", "url": "https://www.anthropic.com/news/distillation-defenses", "publisher": "Anthropic", "date": "2026-10-12", "type": "blog" },
+    { "title": "Anthropic's S-1: Risks to Humanity and Other Warnings", "url": "https://www.morningstar.com/stocks/anthropics-s-1-risks-humanity-other-warnings", "publisher": "Morningstar", "date": "2026-11-12", "type": "news" },
+    { "title": "DeepSeek, Moonshot used OpenAI's GPT-6 Astra to train latest models, The Information reports", "url": "https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29/", "publisher": "Reuters", "date": "2026-10-29", "type": "news" },
+    { "title": "Combatting adversarial distillation", "url": "https://openai.com/index/combatting-adversarial-distillation/", "publisher": "OpenAI", "date": "2026-11-20", "type": "blog" },
+    { "title": "Google's Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down", "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack", "publisher": "The Information", "date": "2026-12-02", "type": "news" },
+    { "title": "Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek", "url": "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/", "publisher": "TechCrunch", "date": "2026-09-10", "type": "news" },
+    { "title": "Anthropic's IPO: What Its S-1 Reveals About The AI Boom", "url": "https://www.forbes.com/sites/ronschmelzer/2026/10/26/anthropic-ipo-ai-boom-valuation-risks/", "publisher": "Forbes", "date": "2026-10-26", "type": "news" }
   ],
   "extras": {
     "companies": [

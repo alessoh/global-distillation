@@ -17,8 +17,11 @@
 // thing they claim: no FAQPage without verbatim question/answer pairs in the
 // data, no ratings, no reviews, no invented keywords.
 //
-// Note: #/methodology is reachable from the hero but is not registered in
-// app.js ROUTES, so it has no canonical URL yet and is deliberately absent here.
+// The publisher, its parent organisation and the contact address come from
+// data/about.json, the same file the About page is rendered from.
+//
+// Note: /methodology is passed in as a route object by the prerenderer and is
+// deliberately absent from ROUTES here.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -54,6 +57,7 @@ export const ROUTES = [
   { id: 'library',   file: 'library',   name: 'Library',    sub: 'Distillation methods explained' },
   { id: 'timeline',  file: 'timeline',  name: 'Timeline',   sub: '2006 to today' },
   { id: 'compare',   file: null,        name: 'Compare',    sub: 'Build your own comparison' },
+  { id: 'about',     file: null,        name: 'About',      sub: 'Who publishes this, and why', pageType: 'AboutPage' },
 ];
 
 const DATA_FILES = ROUTES.filter((r) => r.file).map((r) => r.file);
@@ -164,7 +168,13 @@ function faqPairs(d) {
 const orgRef = () => ({ '@id': ORIGIN + '/#org' });
 const siteRef = () => ({ '@id': ORIGIN + '/#website' });
 
+/** Publisher details as stated on the About page; null when the file is absent. */
+const readAbout = () => readJson(path.join(ROOT, 'data', 'about.json'));
+
 function organizationNode(pkg) {
+  const about = readAbout() || {};
+  const parent = about.publisher && about.publisher.parent && about.publisher.parent.name;
+  const email = about.contact && about.contact.email;
   return {
     '@type': ['Organization', 'Project'],
     '@id': ORIGIN + '/#org',
@@ -175,6 +185,17 @@ function organizationNode(pkg) {
     ...(pkg && pkg.repository && pkg.repository.url
       ? { sameAs: [String(pkg.repository.url).replace(/^git\+/, '').replace(/\.git$/, '')] }
       : {}),
+    ...(parent ? { parentOrganization: { '@type': 'Organization', name: parent } } : {}),
+    ...(email ? {
+      email,
+      contactPoint: {
+        '@type': 'ContactPoint',
+        contactType: 'editorial and corrections',
+        email,
+        url: ORIGIN + '/about',
+        availableLanguage: 'en',
+      },
+    } : {}),
   };
 }
 
@@ -257,11 +278,13 @@ export function jsonLdFor(route, data) {
 
   const stamps = Object.values(bundle || {}).map((x) => x && x.updated).filter(Boolean).sort();
   const modified = (d && d.updated) || stamps[stamps.length - 1] || null;
-  const name = d ? d.title : (r.id ? r.name : 'Global Distillation');
-  const description = d ? clamp(d.summary, 400) : (r.id ? r.sub : SITE_DESCRIPTION);
+  const about = r.id === 'about' ? readAbout() : null;
+  const name = d ? d.title : (about && about.title) || (r.id ? r.name : 'Global Distillation');
+  const description = d ? clamp(d.summary, 400)
+    : (about && about.standfirst) || (r.id ? r.sub : SITE_DESCRIPTION);
 
   graph.push({
-    '@type': r.file || !r.id ? 'WebPage' : 'CollectionPage',
+    '@type': r.pageType || (r.file || !r.id ? 'WebPage' : 'CollectionPage'),
     '@id': url + '#webpage',
     url,
     name,
@@ -281,7 +304,9 @@ export function jsonLdFor(route, data) {
       height: 630,
     },
     breadcrumb: { '@id': url + '#breadcrumb' },
-    ...(modified ? { dateModified: modified } : {}),
+    // The About page is about the publisher itself.
+    ...(r.id === 'about' ? { mainEntity: orgRef() } : {}),
+    ...(about && about.updated ? { dateModified: about.updated } : modified ? { dateModified: modified } : {}),
   });
 
   graph.push({

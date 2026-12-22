@@ -1667,6 +1667,12 @@ a.card:hover, button.card:hover {
 }
 .prose p { font-size: var(--fs-body); line-height: 1.62; color: var(--ink-2); }
 .prose em { font-style: italic; color: var(--ink); }
+.prose a { color: var(--ink); border-bottom: 1px solid var(--rule-strong); }
+.prose a:hover { color: var(--accent-ink); border-color: var(--accent); }
+.prose__contact { font-weight: 500; }
+.prose__more { margin-top: var(--s-6); }
+.section[data-perspective="about"] .panel-stack { margin-top: var(--s-6); }
+.foot__links { margin-top: var(--s-3); }
 
 /* Sources and footnotes -------------------------------------------------- */
 

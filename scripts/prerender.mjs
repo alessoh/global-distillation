@@ -45,6 +45,8 @@ const ROUTES = [
     desc: 'Compare frontier teacher models against their distilled students on price, quality, latency, context and licence, using the data behind the whole site.' },
   { id: 'methodology', file: null, label: 'Methodology',
     desc: 'How this compendium is built: where every number comes from, what counts as a distilled model, how often each stream refreshes, and what it cannot tell you.' },
+  { id: 'about', file: null, label: 'About',
+    desc: 'Who publishes Global Distillation, the mission behind it, and how to get in touch. Global Distillation is a project of AI-Hive.' },
 ];
 
 const NAV_IDS = ['overview', 'academic', 'financial', 'political', 'company',
@@ -60,7 +62,8 @@ const NAV_IDS = ['overview', 'academic', 'financial', 'political', 'company',
 const SEO = {
   overview: {
     title: 'AI Model Distillation: Costs, Methods and Policy',
-    desc: 'How frontier AI models are copied into smaller, cheaper ones — the research, the token prices, the lawsuits and the policy. 468 cited sources, updated daily.',
+    desc: (all) => 'How frontier AI models are copied into smaller, cheaper ones — the research, the token prices, the lawsuits and the policy. ' +
+      distinctSources(Object.values(all)) + ' cited sources, updated daily.',
   },
   academic: {
     title: 'Knowledge Distillation Research: 46 Key Papers',
@@ -72,7 +75,8 @@ const SEO = {
   },
   political: {
     title: 'Is AI Distillation Legal? Policy and Disputes',
-    desc: 'Does copying a model through its API break the law? 25 policies, 14 disputes including OpenAI vs DeepSeek, and the legal theories in play.',
+    desc: (all) => 'Does copying a model through its API break the law? ' + count(all.political, 'policies') + ' policies, ' +
+      count(all.political, 'disputes') + ' disputes including OpenAI vs DeepSeek, and the legal theories in play.',
   },
   company: {
     title: 'Which AI Labs Use Distillation — and Ban It',
@@ -92,7 +96,8 @@ const SEO = {
   },
   timeline: {
     title: 'History of AI Distillation: 2006 to Today',
-    desc: '130 dated events, from the 2006 model-compression paper to the DeepSeek shock and the policy fights that followed, each linked to its source.',
+    desc: (all) => ((all.timeline && all.timeline.timeline) || []).length +
+      ' dated events, from the 2006 model-compression paper to the DeepSeek shock and the policy fights that followed, each linked to its source.',
   },
   compare: {
     title: 'Compare Distilled AI Models Side by Side',
@@ -102,7 +107,16 @@ const SEO = {
     title: 'Methodology: How This Compendium Is Built',
     desc: 'Where every number comes from, what counts as a distilled model, how often each data stream refreshes, and what this compendium cannot tell you.',
   },
+  about: {
+    title: 'About Global Distillation: Publisher and Mission',
+    desc: 'Global Distillation is a public, sourced reference on AI model distillation, published by AI-Hive. Its mission, who is behind it, and how to get in touch.',
+  },
 };
+
+/** Length of a perspective's extras list, for snippets that quote a count. */
+function count(d, key) { return ((d && d.extras && d.extras[key]) || []).length; }
+/** A snippet is either fixed copy or a function of the data it counts. */
+const seoDesc = (seo, all) => (seo && (typeof seo.desc === 'function' ? seo.desc(all) : seo.desc)) || '';
 
 const RAIL = {
   perspective: [
@@ -795,6 +809,45 @@ function methodologyBody(all) {
     '</section>';
 }
 
+/** About: the publisher, the mission and the contact address, from data/about.json. */
+function aboutBody() {
+  const a = readData('about');
+  if (!a) throw new Error('data/about.json is missing; the About page has nothing to render');
+  const parent = (a.publisher && a.publisher.parent && a.publisher.parent.name) || '';
+  const email = (a.contact && a.contact.email) || '';
+  const mail = email ? '<a href="mailto:' + attr(email) + '">' + esc(email) + '</a>' : '';
+  const facts = {
+    id: 'about-facts',
+    title: 'At a glance',
+    description: 'The publisher, how to reach it, and the terms the work is offered on.',
+    columns: [
+      { key: 'item', label: 'Item', type: 'text' },
+      { key: 'detail', label: 'Detail', type: 'text' },
+    ],
+    rows: (a.facts || []).map((f) => ({ item: f.item, detail: f.detail })),
+    notes: '',
+    sources: [],
+  };
+  return '<section class="section" data-perspective="about">' +
+    '<header class="section__head"><div>' +
+    '<p class="eyebrow"><span class="eyebrow__dot"></span>About' +
+    (parent ? ' · Published by ' + esc(parent) : '') + '</p>' +
+    '<h1 class="section__title">' + esc(a.title || 'About Global Distillation') + '</h1>' +
+    '<p class="section__standfirst">' + esc(a.standfirst || '') + '</p>' +
+    '</div></header>' +
+    '<div class="prose">' +
+    (a.sections || []).map((s) =>
+      '<div class="prose__block"><h2 class="prose__head">' + esc(s.heading) + '</h2>' +
+      (s.paragraphs || []).map((p) => '<p>' + esc(p) + '</p>').join('') +
+      (/^contact$/i.test(String(s.heading || '').trim()) && mail
+        ? '<p class="prose__contact">Email: ' + mail + '</p>' : '') +
+      '</div>').join('') +
+    '</div>' +
+    '<div class="panel-stack">' + tableHtml(facts) + '</div>' +
+    '<p class="prose__more"><a class="btn--link" href="/methodology">How this compendium is built</a></p>' +
+    '</section>';
+}
+
 /* ------------------------------------------------------------------ shell */
 
 /**
@@ -841,7 +894,7 @@ function replaceHeadMeta(html, route, all, title, desc, url) {
   const schemaRoute = route.id === 'overview' ? ''
     : route.id === 'methodology'
       ? { id: 'methodology', file: null, name: 'Methodology', sub: route.desc }
-      : route.id;
+      : route.id;   // 'about' is a route gen-schema.mjs knows by id
 
   const tags = headMetaFor
     ? headMetaFor(schemaRoute, all, { title, description: desc })
@@ -886,7 +939,7 @@ function pageFor(route, all, shell, live) {
       : route.label + ' — Global Distillation'));
   // Every description goes through describe(): a search snippet truncates near 160
   // characters, and a route's own copy must not be exempt from that.
-  const desc = describe((seo && seo.desc) || (d ? d.summary : route.desc));
+  const desc = describe(seoDesc(seo, all) || (d ? d.summary : route.desc));
   const url = urlFor(route.id);
 
   let html = shell;
@@ -943,6 +996,7 @@ function pageFor(route, all, shell, live) {
   const body = route.id === 'overview' ? overviewBody(all, live)
     : route.id === 'compare' ? compareBody(all)
       : route.id === 'methodology' ? methodologyBody(all)
+        : route.id === 'about' ? aboutBody()
         : perspectiveBody(route, d);
   html = swap(html, '<div id="view" class="view" aria-live="polite"></div>',
     '<div id="view" class="view" aria-live="polite">' + body + '</div>',
@@ -982,10 +1036,15 @@ function main() {
   /* ---------------------------------------------------- the home page */
   // Only the head is owned elsewhere (gen-schema.mjs writes the marked block in
   // it); this touches nothing but the inside of #view.
+  // The home page's own description quotes a source count, so it has to be
+  // refreshed with the data like every other page's; left alone it went stale.
+  const rootDesc = describe(seoDesc(SEO.overview, all));
   const rootHtml = swap(shell, VIEW_EMPTY,
     '<div id="view" class="view" aria-live="polite">' + BODY_START +
     overviewBody(all, live) + BODY_END + '</div>',
-    'the empty #view container the app renders into');
+    'the empty #view container the app renders into')
+    .replace(/<meta name="description"[^>]*>/, '<meta name="description" content="' + attr(rootDesc) + '">')
+    .replace(/<meta property="og:description"[^>]*>/, '<meta property="og:description" content="' + attr(rootDesc) + '">');
   fs.writeFileSync(shellFile, rootHtml, 'utf8');
   written.push(['index.html', rootHtml.length]);
 
@@ -1003,10 +1062,12 @@ function main() {
     if (r.file && !d) continue;
     entries.push({
       loc: urlFor(r.id),
-      lastmod: (d && String(d.updated).slice(0, 10)) || newest,
+      lastmod: (d && String(d.updated).slice(0, 10)) ||
+        (r.id === 'about' && String((readData('about') || {}).updated || '').slice(0, 10)) || newest,
       freq: r.file ? 'daily' : 'weekly',
       pri: ['library', 'customer', 'financial'].includes(r.id) ? '0.9'
-        : ['compare', 'methodology'].includes(r.id) ? '0.6' : '0.8',
+        : ['compare', 'methodology'].includes(r.id) ? '0.6'
+          : r.id === 'about' ? '0.5' : '0.8',
     });
   }
   const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n' +
