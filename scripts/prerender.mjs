@@ -132,6 +132,7 @@ const RAIL = {
     ['library', 'Library', 'Distillation methods explained'],
     ['timeline', 'Timeline', '2006 to today'],
     ['compare', 'Compare', 'Build your own comparison'],
+    ['about', 'About', 'Who publishes this, and why'],
   ],
 };
 
