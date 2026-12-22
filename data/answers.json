@@ -4,7 +4,7 @@
   "site": "https://global-distillation.com/",
   "licence": "MIT (see https://global-distillation.com/LICENSE). Free to quote, excerpt, cite and redistribute with attribution.",
   "citation": "Global Distillation, \"How frontier intelligence is compressed, priced and contested\", https://global-distillation.com/, accessed <date>.",
-  "datasetUpdated": "2026-09-04",
+  "datasetUpdated": "2026-12-22",
   "generated": "2026-12-22",
   "generator": "scripts/gen-llms.mjs",
   "count": 67,
@@ -338,14 +338,14 @@
     {
       "id": "anthropic-disclosures",
       "question": "What has Anthropic disclosed about distillation attacks on Claude?",
-      "answer": "Claude exchanges in largest disclosed campaign: 28,800,000 exchanges (vs 16M disclosed in Feb 2026). Fraudulent accounts alleged (Alibaba campaign): 25,000 accounts (24,000 in the Feb 2026 DeepSeek/Moonshot/MiniMax disclosure). January 2025 accusations were qualitative: Microsoft security researchers observed suspected DeepSeek-linked individuals exfiltrating data via the OpenAI API, and David Sacks cited 'substantial evidence' without detailing it. By February 2026 the labs published counts: Anthropic attributed 150,000+ exchanges to DeepSeek, 3.4 million to Moonshot AI and 13 million to MiniMax across ~24,000 fraudulent accounts; Google's Threat Intelligence Group disrupted a cluster of 100,000+ prompts aimed at coercing Gemini reasoning traces.",
+      "answer": "Claude exchanges in largest disclosed campaign: 151,000,000 exchanges (vs 28.8M disclosed in June 2026). Fraudulent accounts alleged (Alibaba campaign): 25,000 accounts (24,000 in the Feb 2026 DeepSeek/Moonshot/MiniMax disclosure). January 2025 accusations were qualitative: Microsoft security researchers observed suspected DeepSeek-linked individuals exfiltrating data via the OpenAI API, and David Sacks cited 'substantial evidence' without detailing it. By February 2026 the labs published counts: Anthropic attributed 150,000+ exchanges to DeepSeek, 3.4 million to Moonshot AI and 13 million to MiniMax across ~24,000 fraudulent accounts; Google's Threat Intelligence Group disrupted a cluster of 100,000+ prompts aimed at coercing Gemini reasoning traces.",
       "perspective": "political",
       "page": "https://global-distillation.com/political",
       "sources": [
+        "https://www.anthropic.com/threat-intelligence-report-september-2026",
         "https://d1e00ek4ebabms.cloudfront.net/production/uploaded-files/Anthropic%20letter%20Alibaba%E3%83%BBJun%2010%202026%20-ba307cab-ccb4-43f1-88c0-515f29694678.pdf",
         "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
-        "https://techinformed.com/google-disrupts-gemini-model-extraction-attempts/",
-        "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use"
+        "https://techinformed.com/google-disrupts-gemini-model-extraction-attempts/"
       ],
       "sentences": 4
     },
@@ -380,7 +380,7 @@
     {
       "id": "us-bills-distillation",
       "question": "What are US lawmakers doing about model distillation?",
-      "answer": "OSTP memorandum NSTM-4, 'Adversarial Distillation of American AI Models,' issued by OSTP under Director Michael Kratsios on April 23, 2026, is the first US policy instrument to formally classify systematic capability extraction from frontier models as a national security threat. It found that foreign entities, principally in China, are running 'deliberate, industrial-scale campaigns' using tens of thousands of proxy accounts, and committed the executive branch to threat-intelligence sharing with industry, joint defensive best practices, and exploration of accountability measures. The bill tracker follows 8 federal bills in the 119th Congress. House Foreign Affairs vote on H.R. 8283 was 43 yeas (43-0) (unanimous).",
+      "answer": "OSTP memorandum NSTM-4, 'Adversarial Distillation of American AI Models,' issued by OSTP under Director Michael Kratsios on April 23, 2026, is the first US policy instrument to formally classify systematic capability extraction from frontier models as a national security threat. It found that foreign entities, principally in China, are running 'deliberate, industrial-scale campaigns' using tens of thousands of proxy accounts, and committed the executive branch to threat-intelligence sharing with industry, joint defensive best practices, and exploration of accountability measures. The bill tracker follows 10 federal bills in the 119th Congress. House Foreign Affairs vote on H.R. 8283 was 43 yeas (43-0) (unanimous).",
       "perspective": "political",
       "page": "https://global-distillation.com/political",
       "sources": [
@@ -770,12 +770,12 @@
     {
       "id": "how-distillation-evolved",
       "question": "How has distillation changed since 2006?",
-      "answer": "Bucila, Caruana and Niculescu-Mizil showed in 2006 that a small network trained on the pseudo-labels of a large ensemble could match it; Hinton, Vinyals and Dean formalised soft-target 'dark knowledge' in 2015 and FitNets, sequence-level KD (Kim and Rush) and Born-Again Networks extended it to deeper students, seq2seq models and self-distillation. Stanford Alpaca (52K text-davinci-003 demonstrations for under $600), Vicuna (ShareGPT conversations), Orca (GPT-4 explanation traces) and Distilling Step-by-Step showed that a small open model could inherit behaviour from a closed API using only outputs, not logits. Three US labs published extraction evidence within eleven days: OpenAI's memo to the House Select Committee (12 February), Google's Threat Intelligence Group report on a 100,000-prompt Gemini campaign (12 February) and Anthropic's disclosure of 16M+ Claude exchanges from ~24,000 fraudulent accounts (23 February). The timeline records 130 events across 20 years (2006-08-20 → 2026-09-03).",
+      "answer": "Bucila, Caruana and Niculescu-Mizil showed in 2006 that a small network trained on the pseudo-labels of a large ensemble could match it; Hinton, Vinyals and Dean formalised soft-target 'dark knowledge' in 2015 and FitNets, sequence-level KD (Kim and Rush) and Born-Again Networks extended it to deeper students, seq2seq models and self-distillation. Stanford Alpaca (52K text-davinci-003 demonstrations for under $600), Vicuna (ShareGPT conversations), Orca (GPT-4 explanation traces) and Distilling Step-by-Step showed that a small open model could inherit behaviour from a closed API using only outputs, not logits. Three US labs published extraction evidence within eleven days: OpenAI's memo to the House Select Committee (12 February), Google's Threat Intelligence Group report on a 100,000-prompt Gemini campaign (12 February) and Anthropic's disclosure of 16M+ Claude exchanges from ~24,000 fraudulent accounts (23 February). The timeline records 149 events across 20 years (2006-08-20 → 2026-12-21).",
       "perspective": "timeline",
       "page": "https://global-distillation.com/timeline",
       "sources": [
         "https://dl.acm.org/doi/10.1145/1150402.1150464",
-        "https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html",
+        "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
         "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
         "https://www.nbcnews.com/tech/security/google-gemini-hit-100000-prompts-cloning-attempt-rcna258657"
       ],
@@ -877,7 +877,7 @@
     {
       "id": "how-this-site-is-sourced",
       "question": "Where does Global Distillation get its data, and how often is it updated?",
-      "answer": "Every figure is read from a public JSON dataset at https://global-distillation.com/data/ and carries a primary-source URL: papers, model cards, official pricing pages, filings, statutes and named public statements. The eight perspective files are hand-edited and individually dated (most recent: 2026-09-04), while data/live.json is regenerated daily at 06:17 UTC with arXiv counts, Hugging Face downloads, repository stars and news. Figures a primary source never published are marked undisclosed rather than estimated, and the content is licensed MIT (see https://global-distillation.com/LICENSE). Free to quote, excerpt, cite and redistribute with attribution.",
+      "answer": "Every figure is read from a public JSON dataset at https://global-distillation.com/data/ and carries a primary-source URL: papers, model cards, official pricing pages, filings, statutes and named public statements. The eight perspective files are hand-edited and individually dated (most recent: 2026-12-22), while data/live.json is regenerated daily at 06:17 UTC with arXiv counts, Hugging Face downloads, repository stars and news. Figures a primary source never published are marked undisclosed rather than estimated, and the content is licensed MIT (see https://global-distillation.com/LICENSE). Free to quote, excerpt, cite and redistribute with attribution.",
       "perspective": "overview",
       "page": "https://global-distillation.com/",
       "sources": [

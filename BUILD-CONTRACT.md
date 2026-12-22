@@ -56,6 +56,7 @@ export function renderSection(el, d, route): void   // generic perspective page
 export function renderOverview(el, ctx): void       // ctx = { data, live }
 export function renderCompare(el, ctx): void
 export function renderMethodology(el, ctx): void
+export function renderAbout(el, ctx): void         // ctx = { about, data, live }; about = data/about.json
 export function renderTable(spec): string           // returns HTML, used by library.js too
 export function renderChart(node, spec): void       // mounts an ECharts instance
 export const echartsTheme                            // registered as 'gd'

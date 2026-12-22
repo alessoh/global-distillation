@@ -52,3 +52,25 @@ Dates are ISO `YYYY-MM-DD` (or `YYYY-MM` / `YYYY` when only that is known).
 - customer.extras.models[]: { model, vendor, isDistilled: bool, teacher, params_b, input_per_mtok_usd, output_per_mtok_usd, mmlu, gpqa, humaneval_or_swe, latency_ttft_ms, contextK, license, releaseDate, source }
 - customer.extras.decisionGuide[]: { useCase, recommendation, why, models[] }
 - timeline.extras: none (timeline[] is the primary content, 40+ events 2006 → 2026)
+
+## `data/about.json`
+
+Not a perspective file. It holds the copy for the About page and the publisher details that
+`scripts/gen-schema.mjs` writes into the site-wide `Organization` node, so the page, the JSON-LD
+and `llms.txt` cannot disagree. Edit it, then run `npm run prerender`, `npm run gen-llms` and
+`npm run gen-schema`.
+
+```jsonc
+{
+  "page": "about",
+  "title": "About Global Distillation",
+  "updated": "2026-12-22",
+  "standfirst": "One sentence shown under the title and used as the page description in JSON-LD.",
+  "publisher": { "name": "Global Distillation", "parent": { "name": "AI-Hive" } },   // parent -> schema.org parentOrganization
+  "contact": { "email": "info@hpeteralesso.com" },                                   // -> Organization.email and contactPoint
+  "sections": [ { "heading": "Mission", "paragraphs": ["plain text, one string per paragraph"] } ],
+  "facts": [ { "item": "Parent company", "detail": "AI-Hive" } ]                    // the "At a glance" table
+}
+```
+
+A section whose heading is exactly `Contact` has the email address appended as a mail link.

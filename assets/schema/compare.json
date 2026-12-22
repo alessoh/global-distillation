@@ -36,7 +36,19 @@
       },
       "sameAs": [
         "https://github.com/alessoh/global-distillation"
-      ]
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AI-Hive"
+      },
+      "email": "info@hpeteralesso.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "editorial and corrections",
+        "email": "info@hpeteralesso.com",
+        "url": "https://global-distillation.com/about",
+        "availableLanguage": "en"
+      }
     },
     {
       "@type": "CollectionPage",
@@ -63,7 +75,7 @@
       "breadcrumb": {
         "@id": "https://global-distillation.com/compare#breadcrumb"
       },
-      "dateModified": "2026-09-04"
+      "dateModified": "2026-12-22"
     },
     {
       "@type": "BreadcrumbList",

@@ -77,7 +77,7 @@
       ]
     },
     {
-      "source": "/:route(overview|academic|financial|political|company|developer|customer|library|timeline|compare|methodology)",
+      "source": "/:route(overview|academic|financial|political|company|developer|customer|library|timeline|compare|methodology|about)",
       "headers": [
         {
           "key": "cache-control",

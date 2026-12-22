@@ -1,0 +1,41 @@
+{
+  "page": "about",
+  "title": "About Global Distillation",
+  "updated": "2026-12-22",
+  "standfirst": "Global Distillation is a public, sourced reference on AI model distillation, published by AI-Hive.",
+  "publisher": {
+    "name": "Global Distillation",
+    "parent": { "name": "AI-Hive" }
+  },
+  "contact": { "email": "info@hpeteralesso.com" },
+  "sections": [
+    {
+      "heading": "Who publishes this",
+      "paragraphs": [
+        "Global Distillation is a project of AI-Hive, its parent company. AI-Hive is responsible for the research, the data files and the software that builds this site.",
+        "The site is independent of the AI laboratories, cloud providers and government bodies it reports on. It carries no advertising, and no company pays to be included, excluded or ranked."
+      ]
+    },
+    {
+      "heading": "Mission",
+      "paragraphs": [
+        "The mission of Global Distillation is to give anyone who builds, buys, regulates or studies AI models one accurate, sourced and freely reusable account of model distillation: how it works, what it costs, who uses it, and how it is contested.",
+        "Distillation moves capability from a large teacher model into a small, cheap student. It is how most affordable AI models are made, and since 2025 it has also been the subject of accusations between laboratories, of export-control policy and of legislation. Those threads are usually reported separately. This site keeps them in one place so that a developer, a buyer, a policy analyst and a researcher can each start from the same evidence.",
+        "Three commitments follow from that mission. Every figure links to a primary source that a reader can open. A figure that no primary source has published is written as undisclosed and is never estimated. All of the underlying data is published as JSON under the MIT licence, free to quote, cite and reuse with attribution."
+      ]
+    },
+    {
+      "heading": "Contact",
+      "paragraphs": [
+        "Corrections, questions, licensing enquiries and press requests are welcome by email. If a figure is wrong, please include the page, the figure and a primary source for the corrected value. Corrections can also be proposed as an issue or pull request on the public repository."
+      ]
+    }
+  ],
+  "facts": [
+    { "item": "Parent company", "detail": "AI-Hive" },
+    { "item": "Contact", "detail": "info@hpeteralesso.com" },
+    { "item": "Source code and data", "detail": "github.com/alessoh/global-distillation" },
+    { "item": "Licence", "detail": "MIT, for the code and the data" },
+    { "item": "Update cadence", "detail": "Live signals daily at 06:17 UTC; research files on revision, each with its own date" }
+  ]
+}

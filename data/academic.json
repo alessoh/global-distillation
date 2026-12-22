@@ -1,7 +1,7 @@
 {
   "perspective": "academic",
   "title": "Knowledge distillation research: from dark knowledge to on-policy reasoning transfer",
-  "updated": "2026-09-04",
+  "updated": "2026-12-22",
   "summary": "Knowledge distillation began as a model-compression trick — Buciluă, Caruana and Niculescu-Mizil compressed an ensemble into a single net in 2006, and Hinton, Vinyals and Dean gave it its modern soft-target formulation in 2015 (now ~25.9k citations). For a decade the literature organised itself along three axes — what is transferred (response/logit, feature, relation), how the teacher is available (white-box logits vs black-box text), and when the student samples (offline, online, self) — with BERT-era students such as DistilBERT, TinyBERT and MobileBERT retaining 96.8-99.2% of teacher quality at 1.7-7.5x smaller size (DistilBERT is 40% smaller; TinyBERT 7.5x, MobileBERT 4.3x). The January 2025 release of the DeepSeek-R1-Distill series turned distillation from a compression tool into the default way to transfer reasoning: an 800k-trace SFT run on Qwen2.5-32B reached AIME 2024 pass@1 of 72.6 versus 47.0 for large-scale RL applied to the same base model, and triggered a wave of ultra-cheap replications (Sky-T1 at under $450, s1 at 1,000 samples and ~7 H100-hours, LIMO at 817 samples, Bespoke-Stratos at 17k). Since late 2025 the frontier has shifted from off-policy trace imitation to on-policy distillation, where the student samples and the teacher grades every token: arXiv submissions mentioning on-policy distillation jumped from 38 in 2025 to 359 in the first eight months of 2026, and Qwen3, DeepSeek-V4 and Nemotron 3 Ultra all use it as a primary post-training stage — Qwen3 reports matching-or-better results at roughly one tenth of RL GPU-hours. The open research questions are now theoretical rather than engineering: distillation scaling laws, the capacity gap between teacher and student, whether students can ever exceed their teachers, and the homogenisation/model-collapse risk of a literature increasingly trained on its own outputs.",
   "stats": [
     {
@@ -1837,6 +1837,27 @@
       "detail": "A Hugging Face community post surveying 2026 frontier releases reports that Qwen3, DeepSeek-V4, GLM-5, Nemotron 3 Ultra and Cursor Composer 2.5 use some form of distillation — spanning black-box traces, white-box logits, on-policy grading and self-distillation — and infers from its post-training recipe that Gemma 4 likely does too.",
       "category": "research",
       "source": "https://huggingface.co/blog/sergiopaniego/distillation-2026"
+    },
+    {
+      "date": "2026-09",
+      "title": "'Distillation Defenses Easily Break After Reinforcement Learning'",
+      "detail": "Javaheri, Panfilov, Britton, Gal and Gideoni argue that defences are tested only immediately after distillation, while a realistic attacker follows with reinforcement learning. In their experiments a student distilled from antidistillation-sampled output looks degraded at first but recovers to the unpoisoned baseline after RL at low and mild poisoning levels (about 41% against 40.6% average accuracy for Qwen2.5-0.5B). Output-poisoning defences therefore need to be evaluated after the attacker's whole pipeline.",
+      "category": "research",
+      "source": "https://arxiv.org/abs/2609.35699"
+    },
+    {
+      "date": "2026-11",
+      "title": "'Fingerprinting the Dispatchers behind Distributed Model Extraction'",
+      "detail": "Khilar shows that request-start and stream-end timestamps can reveal which accounts share one client-side dispatcher. From a 20% seed of known accounts, timing alone ranks the remaining keys at AUC 0.92 to 1.00 within 20 minutes, including on a production trace of 1,611 to 3,069 real accounts. An attacker who pins each worker to one key avoids detection but keeps only 55 to 61% of its throughput under binding quotas.",
+      "category": "research",
+      "source": "https://arxiv.org/abs/2611.06661"
+    },
+    {
+      "date": "2026-12",
+      "title": "Study uses ByteDance as a control to estimate what distillation is worth",
+      "detail": "Xu and Huang compare ByteDance, which banned distillation internally in August, with the Chinese developers accused of it. After a 4.04-point correction for self-reported scores, ByteDance's 2026 flagships trail the US frontier by about 7.2 months, roughly the same as the accused developers' best models. The accused developers score 2.6 to 4.5 months ahead of US models with comparable training compute, which is consistent with a benefit from distillation, but the authors say they cannot separate that from other explanations.",
+      "category": "research",
+      "source": "https://arxiv.org/abs/2612.11833"
     }
   ],
   "glossary": [
@@ -2264,6 +2285,27 @@
       "url": "https://arxiv.org/abs/1910.10699",
       "publisher": "arXiv (MIT / Google Research)",
       "date": "2019-10-23",
+      "type": "paper"
+    },
+    {
+      "title": "Distillation Defenses Easily Break After Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2609.35699",
+      "publisher": "arXiv",
+      "date": "2026-09",
+      "type": "paper"
+    },
+    {
+      "title": "Fingerprinting the Dispatchers behind Distributed Model Extraction",
+      "url": "https://arxiv.org/abs/2611.06661",
+      "publisher": "arXiv",
+      "date": "2026-11",
+      "type": "paper"
+    },
+    {
+      "title": "Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study",
+      "url": "https://arxiv.org/abs/2612.11833",
+      "publisher": "arXiv",
+      "date": "2026-12",
       "type": "paper"
     }
   ],

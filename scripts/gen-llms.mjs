@@ -251,6 +251,8 @@ const PAGES = [
     desc: 'An interactive builder: pick two to four models and compare price, quality, latency, context and licence side by side, drawn from the same customer dataset.' },
   { id: 'methodology', name: 'Methodology', file: null, group: 'reference',
     desc: 'How the compendium is built: where each figure comes from, what counts as a distilled model, how often each data stream is refreshed, and what the method cannot tell you.' },
+  { id: 'about', name: 'About', file: null, group: 'reference',
+    desc: 'Who publishes the compendium and why: Global Distillation is a project of AI-Hive, its parent company. The mission statement, and the contact address for corrections and enquiries, info@hpeteralesso.com.' },
 ];
 
 /** Counts sentence for a data-backed page, derived entirely from the file. */
@@ -288,7 +290,8 @@ function buildLlms() {
     'never published are marked "undisclosed" rather than estimated. The eight perspective files are edited ' +
     'by hand and dated individually; the live signals file (arXiv counts, Hugging Face downloads, repository ' +
     'stars, news) is refreshed automatically every day at 06:17 UTC. Content is licensed ' + LICENCE +
-    ' Cite as: ' + CITATION + ', accessed <date>. Dataset last updated ' + STAMP + '.'));
+    ' Cite as: ' + CITATION + ', accessed <date>. Dataset last updated ' + STAMP + '.' +
+    ' Global Distillation is published by AI-Hive, its parent company; contact info@hpeteralesso.com.'));
   L.push('');
   L.push('## Perspectives');
   L.push('');
@@ -649,6 +652,8 @@ function buildFull() {
   L.push('Site:            ' + ORIGIN + '/');
   L.push('Licence:         ' + LICENCE);
   L.push('Cite as:         ' + CITATION + ', accessed <date>.');
+  L.push('Publisher:       Global Distillation, a project of AI-Hive (parent company). ' + ORIGIN + '/about');
+  L.push('Contact:         info@hpeteralesso.com');
   L.push('Dataset updated: ' + STAMP + ' (live signals refresh daily at 06:17 UTC)');
   L.push('Digest built:    from data/*.json as of ' + GENERATED + ', by scripts/gen-llms.mjs');
   L.push('Machine data:    ' + ORIGIN + '/data/ — one JSON file per section, schema at ' + ORIGIN + '/data/SCHEMA.md');

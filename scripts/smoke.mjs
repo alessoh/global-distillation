@@ -15,7 +15,7 @@ import { chromium } from 'playwright';
 
 const BASE = process.argv[2] || 'http://localhost:4173';
 const ROUTES = ['overview', 'academic', 'financial', 'political', 'company',
-  'developer', 'customer', 'library', 'timeline', 'compare'];
+  'developer', 'customer', 'library', 'timeline', 'compare', 'methodology', 'about'];
 
 const DATA_404_OK = /\/data\/(academic|financial|political|company|developer|customer|library|timeline|live)\.json/;
 
