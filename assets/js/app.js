@@ -18,7 +18,7 @@ export const ROUTES = [
   { id: 'timeline',    label: 'Timeline',   sub: '2006 to today',                  group: 'reference',  file: 'timeline' },
   { id: 'compare',     label: 'Compare',    sub: 'Build your own comparison',      group: 'reference',  file: null },
   { id: 'methodology', label: 'Methodology', sub: 'How this compendium is built',  group: 'hidden',     file: null },
-  { id: 'about',       label: 'About',       sub: 'Who publishes this, and why',   group: 'hidden',     file: null },
+  { id: 'about',       label: 'About',       sub: 'Who publishes this, and why',   group: 'reference',    file: null },
 ];
 
 const NAV_IDS = ['overview','academic','financial','political','company','developer','customer','library','timeline'];
